@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daar-ul-Hikmah Group of Schools, Ileogbo | Knowledge, Faith &amp; Character</title>
+  <meta name="description" content="Daar-ul-Hikmah Group of Schools, Ileogbo — Owned and managed by MSSN Ileogbo Central Branch. Balanced Islamic and secular education from Early Years to Senior Secondary School." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter & Amiri (for Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind Custom Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#1e3a5f',
+              dark: '#152c4a',
+              light: '#294c7a',
+            },
+            skyaccent: {
+              DEFAULT: '#b8d8e8',
+              soft: '#dbeafe',
+              pale: '#f0f7fc',
+            },
+            emeraldbrand: {
+              DEFAULT: '#0f5132',
+              light: '#198754',
+            },
+            goldbrand: {
+              DEFAULT: '#d4a017',
+              light: '#f0c850',
+              soft: '#fdf6e2',
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            arabic: ['Amiri', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Subtle Islamic geometric hero pattern overlay */
+    .hero-pattern {
+      background-color: #152c4a;
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(184, 216, 232, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 80% 75%, rgba(212, 160, 23, 0.12) 0%, transparent 45%),
+        linear-gradient(135deg, rgba(30, 58, 95, 0.96) 0%, rgba(21, 44, 74, 0.98) 100%);
+    }
+
+    /* Smooth accordion transition */
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+    }
+    .faq-item.open .faq-content {
+      max-height: 400px;
+    }
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Tab fade-in */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .tab-panel {
+      animation: fadeIn 0.25s ease forwards;
+    }
+  </style>
+</head>
+<body class="font-sans text-slate-800 bg-white antialiased selection:bg-goldbrand/30 selection:text-navy-dark">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-navy-dark text-skyaccent-soft text-xs sm:text-sm py-2 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-4 gap-y-1">
+        <a href="mailto:daarulhikmahschool@gmail.com" class="hover:text-goldbrand-light transition inline-flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-goldbrand-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          daarulhikmahschool@gmail.com
+        </a>
+        <span class="hidden sm:inline text-white/30">|</span>
+        <span class="inline-flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-goldbrand-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-1.257.628a11.042 11.042 0 005.516 5.516l.628-1.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <a href="tel:08165634210" class="hover:text-goldbrand-light">08165634210</a>,
+          <a href="tel:09137132314" class="hover:text-goldbrand-light">09137132314</a>
+        </span>
+      </div>
+      <div class="text-skyaccent font-medium text-center sm:text-right">
+        Owned &amp; Managed by MSSN, Ileogbo Central Branch
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand / Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <!-- Tip: In your GitHub repo, you can replace the SVG below with: <img src="logo.webp" alt="Daar-ul-Hikmah Logo" class="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-cover shadow-sm" /> -->
+          <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-skyaccent flex items-center justify-center border-2 border-navy shadow-sm overflow-hidden shrink-0">
+            <img src="logo.webp" alt="Daar-ul-Hikmah Crest" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="hidden w-full h-full items-center justify-center" aria-hidden="true">
+              <svg viewBox="0 0 100 100" class="w-10 h-10">
+                <circle cx="50" cy="50" r="46" fill="#b8d8e8" stroke="#1e3a5f" stroke-width="3"/>
+                <polygon points="50,14 82,46 50,78 18,46" fill="none" stroke="#1e3a5f" stroke-width="2.5"/>
+                <path d="M52 28 a10 10 0 1 0 10 12 a8 8 0 1 1 -10 -12 Z" fill="#1e3a5f"/>
+                <path d="M32 54 Q50 48 50 58 Q50 48 68 54 L68 65 Q50 60 50 69 Q50 60 32 65 Z" fill="#ffffff" stroke="#1e3a5f" stroke-width="2"/>
+                <rect x="20" y="74" width="60" height="12" rx="2" fill="#1e3a5f"/>
+                <text x="50" y="83" text-anchor="middle" font-size="6.5" fill="#ffffff" font-family="Inter, sans-serif">Knowledge &amp; Faith</text>
+              </svg>
+            </div>
+          </div>
+          <div class="leading-tight">
+            <span class="block text-sm sm:text-base font-extrabold text-navy tracking-tight group-hover:text-emeraldbrand transition">Daar-ul-Hikmah</span>
+            <span class="block text-[11px] sm:text-xs font-medium text-slate-600">Group of Schools, Ileogbo</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700" aria-label="Main Navigation">
+          <a href="#portals" class="hover:text-navy transition">Portals</a>
+          <a href="#about" class="hover:text-navy transition">About Us</a>
+          <a href="#leadership" class="hover:text-navy transition">Leadership</a>
+          <a href="#academics" class="hover:text-navy transition">Academics</a>
+          <a href="#facilities" class="hover:text-navy transition">Facilities</a>
+          <a href="#admissions" class="hover:text-navy transition">Admissions</a>
+          <a href="#gallery" class="hover:text-navy transition">Gallery</a>
+          <a href="#contact" class="px-4 py-2 rounded-xl bg-navy text-white hover:bg-navy-dark shadow-sm transition">Contact Us</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden p-2.5 rounded-xl border border-slate-200 text-navy hover:bg-skyaccent-pale transition">
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4 shadow-lg">
+      <nav class="flex flex-col space-y-2 text-sm font-semibold text-slate-700">
+        <a href="#portals" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-skyaccent-pale hover:text-navy">Online Portals</a>
+        <a href="#about" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-skyaccent-pale hover:text-navy">About Us &amp; Our Story</a>
+        <a href="#leadership" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-skyaccent-pale hover:text-navy">Governance &amp; Leadership</a>
+        <a href="#academics" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-skyaccent-pale hover:text-navy">Academics &amp; Islamic Studies</a>
+        <a href="#facilities" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-skyaccent-pale hover:text-navy">Islamic Life &amp; Facilities</a>
+        <a href="#admissions" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-skyaccent-pale hover:text-navy">Admissions &amp; FAQ</a>
+        <a href="#gallery" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-skyaccent-pale hover:text-navy">Gallery</a>
+        <a href="#contact" class="mobile-link mt-2 px-4 py-3 rounded-xl bg-navy text-white text-center hover:bg-navy-dark">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero-pattern text-white relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Hero Text -->
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-goldbrand/50 text-goldbrand-light text-xs sm:text-sm font-semibold mb-5">
+              <span>“Knowledge, faith &amp; character”</span>
+              <span class="text-white/40">•</span>
+              <span class="font-arabic text-base leading-none">دار الحكمة</span>
+            </div>
+
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white">
+              Raising Knowledgeable Minds and Faithful Hearts.
+            </h1>
+
+            <p class="mt-5 text-base sm:text-lg text-skyaccent-soft/95 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+              An Islamic creche, nursery, primary, and secondary school in Ileogbo, Osun State — combining the complete Nigerian national curriculum with a firm foundation in the Qur’ān, Arabic, and the Sunnah.
+            </p>
+
+            <p class="mt-3 text-sm italic text-goldbrand-light/95 font-medium">
+              Motto: “To the Knowledgeable and Faithful, nothing is difficult.”
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4">
+              <a href="#portals" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-goldbrand text-navy-dark font-bold text-sm sm:text-base shadow-lg hover:bg-goldbrand-light transition">
+                Explore Online Portals
+              </a>
+              <a href="#admissions" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-emeraldbrand text-white font-semibold text-sm sm:text-base shadow-lg hover:bg-emeraldbrand-light transition">
+                Apply for Admission
+              </a>
+              <a href="#contact" class="w-full sm:w-auto px-6 py-3.5 rounded-xl border border-skyaccent/60 text-white font-semibold text-sm sm:text-base hover:bg-white/10 transition">
+                Contact Us
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Crest Card -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="relative bg-white/10 backdrop-blur-sm border border-white/20 rounded-3xl p-6 sm:p-8 max-w-sm w-full text-center shadow-2xl">
+              <div class="w-40 h-40 sm:w-48 sm:h-48 mx-auto rounded-full bg-skyaccent p-1.5 border-4 border-goldbrand/80 shadow-xl flex items-center justify-center overflow-hidden">
+                <!-- Swap in logo.webp inside your GitHub repo root -->
+                <img src="logo.webp" alt="Daar-ul-Hikmah Group of Schools Crest" class="w-full h-full object-cover rounded-full" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="hidden w-full h-full items-center justify-center bg-skyaccent rounded-full">
+                  <svg viewBox="0 0 200 200" class="w-full h-full">
+                    <circle cx="100" cy="100" r="95" fill="#b8d8e8" stroke="#1e3a5f" stroke-width="4"/>
+                    <path d="M90 25 Q100 10 110 25 L110 38 L90 38 Z" fill="none" stroke="#1e3a5f" stroke-width="2.5"/>
+                    <ellipse cx="100" cy="38" rx="18" ry="6" fill="none" stroke="#1e3a5f" stroke-width="2.5"/>
+                    <polygon points="100,45 155,100 100,155 45,100" fill="none" stroke="#1e3a5f" stroke-width="2.5"/>
+                    <path d="M104 72 a18 18 0 1 0 18 22 a14 14 0 1 1 -18 -22 Z" fill="#1e3a5f"/>
+                    <path d="M68 106 Q100 96 100 112 Q100 96 132 106 L132 126 Q100 118 100 132 Q100 118 68 126 Z" fill="#fff" stroke="#1e3a5f" stroke-width="2.5"/>
+                    <text x="100" y="143" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a5f" font-family="Amiri, serif">دار الحكمة</text>
+                    <rect x="42" y="156" width="116" height="22" rx="4" fill="#1e3a5f"/>
+                    <text x="100" y="171" text-anchor="middle" font-size="10.5" fill="#ffffff" font-family="Inter, sans-serif">Knowledge, faith &amp; character</text>
+                  </svg>
+                </div>
+              </div>
+              <h2 class="mt-5 text-lg font-bold text-white">Bilal Ibn Rabbah Islamic Centre</h2>
+              <p class="mt-1 text-xs sm:text-sm text-skyaccent-soft/90">Off Kuta Road, Akosa Area, Ileogbo, Aiyedire L.G., Osun State</p>
+              <div class="mt-5 grid grid-cols-3 gap-2 pt-4 border-t border-white/15 text-center">
+                <div>
+                  <span class="block text-xl font-extrabold text-goldbrand-light">2007</span>
+                  <span class="text-[11px] text-skyaccent-soft/80">Founded</span>
+                </div>
+                <div>
+                  <span class="block text-xl font-extrabold text-goldbrand-light">4</span>
+                  <span class="text-[11px] text-skyaccent-soft/80">School Stages</span>
+                </div>
+                <div>
+                  <span class="block text-xl font-extrabold text-goldbrand-light">3</span>
+                  <span class="text-[11px] text-skyaccent-soft/80">SSS Streams</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Online Portals Strip -->
+    <section class="bg-skyaccent-pale border-b border-skyaccent/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+        <div class="flex flex-wrap items-center justify-center lg:justify-between gap-3 text-xs sm:text-sm">
+          <span class="font-bold text-navy uppercase tracking-wider">Quick Portal Access:</span>
+          <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+            <a href="https://daarulhikmahschool-code.github.io/Daar-ul-Hikmah-learning-portal/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-white border border-navy/20 text-navy font-semibold hover:bg-navy hover:text-white transition shadow-sm">
+              Learning Portal ↗
+            </a>
+            <a href="https://app.klacify.com.ng/resultchecker/student.php?u=4365" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-white border border-emeraldbrand/30 text-emeraldbrand font-semibold hover:bg-emeraldbrand hover:text-white transition shadow-sm">
+              Result Checker (Klacify) ↗
+            </a>
+            <a href="https://daar-ul-hikmah-group-of-schools-ileogbo.iportal.com.ng" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-white border border-emeraldbrand/30 text-emeraldbrand font-semibold hover:bg-emeraldbrand hover:text-white transition shadow-sm">
+              Result Checker (iPortal) ↗
+            </a>
+            <a href="https://app.klacify.com.ng/startcbt/guest.php" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-navy text-white font-semibold hover:bg-navy-dark transition shadow-sm">
+              CBT Exam Portal ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Dedicated Online Portals Section -->
+    <section id="portals" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="inline-block px-3 py-1 rounded-full bg-skyaccent-soft text-navy font-semibold text-xs uppercase tracking-wider">Digital Learning &amp; Assessment</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-navy">Online Portals</h2>
+          <p class="mt-3 text-slate-600">Access study materials, check termly academic reports instantly, and take Computer-Based Tests from anywhere.</p>
+        </div>
+
+        <div class="mt-12 grid md:grid-cols-3 gap-6 lg:gap-8">
+          <!-- Learning Portal Card -->
+          <div class="rounded-2xl border border-slate-200 bg-skyaccent-pale/60 p-6 sm:p-8 flex flex-col justify-between shadow-sm hover:shadow-lg transition group">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-navy text-white flex items-center justify-center shadow-sm">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-navy">Learning Portal</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">Access digital study materials, schemes of work, lesson resources, and online classroom activities prepared by our teachers.</p>
+            </div>
+            <div class="mt-6">
+              <a href="https://daarulhikmahschool-code.github.io/Daar-ul-Hikmah-learning-portal/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-navy text-white font-semibold text-sm hover:bg-navy-dark transition">
+                Open Learning Portal
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7m0-7L10 14M5 5v14a2 2 0 002 2h14"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Result Checker Card (Both Options) -->
+          <div class="rounded-2xl border border-emeraldbrand/25 bg-emeraldbrand/[0.04] p-6 sm:p-8 flex flex-col justify-between shadow-sm hover:shadow-lg transition">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-emeraldbrand text-white flex items-center justify-center shadow-sm">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-navy">Result Checker</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">Check termly report sheets and academic performance securely using either of our two official school result portals.</p>
+            </div>
+            <div class="mt-6 flex flex-col gap-2.5">
+              <a href="https://app.klacify.com.ng/resultchecker/student.php?u=4365" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emeraldbrand text-white font-semibold text-sm hover:bg-emeraldbrand-light transition">
+                Result Portal 1 (Klacify) ↗
+              </a>
+              <a href="https://daar-ul-hikmah-group-of-schools-ileogbo.iportal.com.ng" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-white border border-emeraldbrand text-emeraldbrand font-semibold text-sm hover:bg-emeraldbrand hover:text-white transition">
+                Result Portal 2 (iPortal) ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- CBT Examination Portal Card -->
+          <div class="rounded-2xl border border-goldbrand/40 bg-goldbrand-soft/60 p-6 sm:p-8 flex flex-col justify-between shadow-sm hover:shadow-lg transition">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-goldbrand text-navy-dark flex items-center justify-center shadow-sm">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <h3 class="mt-5 text-xl font-bold text-navy">CBT Examination Portal</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">Take weekly Computer-Based Tests, quizzes, and continuous assessments designed to build speed and exam confidence.</p>
+            </div>
+            <div class="mt-6">
+              <a href="https://app.klacify.com.ng/startcbt/guest.php" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-navy text-white font-semibold text-sm hover:bg-navy-dark transition">
+                Start CBT Exam
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7m0-7L10 14M5 5v14a2 2 0 002 2h14"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About Us & Our Story -->
+    <section id="about" class="py-16 sm:py-20 bg-skyaccent-pale">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-6">
+            <span class="inline-block px-3 py-1 rounded-full bg-white text-navy font-semibold text-xs uppercase tracking-wider border border-skyaccent">About Daar-ul-Hikmah</span>
+            <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-navy">“The House of Wisdom”</h2>
+            <p class="mt-4 text-slate-700 leading-relaxed">
+              Assalāmu ‘alaykum wa raḥmatullāhi wa barakātuh. Owned and managed by the <strong>Muslim Students’ Society of Nigeria (MSSN), Ileogbo Central Branch</strong>, Daar-ul-Hikmah Group of Schools was established to provide families with a balanced education—academically sound and firmly grounded in the Qur’ān and Sunnah.
+            </p>
+            <p class="mt-3 text-slate-700 leading-relaxed">
+              We believe that secular and religious knowledge are not rivals, but partners. A child who can solve an equation and recite the Qur’ān, who understands science and lives by the Sunnah, is equipped for both this life and the Hereafter.
+            </p>
+
+            <!-- Our Story Timeline -->
+            <div class="mt-8 space-y-4">
+              <div class="flex gap-4 bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
+                <div class="shrink-0 w-16 h-12 rounded-lg bg-navy text-goldbrand-light font-extrabold text-sm flex items-center justify-center">2007</div>
+                <div>
+                  <h3 class="font-bold text-navy text-sm sm:text-base">Humble Beginnings at Oke Odo</h3>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Opened in September 2007 in a rented apartment along Aiyedire L.G. Secretariat Road with <strong>32 pupils</strong> across Kindergarten 1 &amp; 2.</p>
+                </div>
+              </div>
+              <div class="flex gap-4 bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
+                <div class="shrink-0 w-16 h-12 rounded-lg bg-emeraldbrand text-white font-extrabold text-sm flex items-center justify-center">2011</div>
+                <div>
+                  <h3 class="font-bold text-navy text-sm sm:text-base">Secondary Section Founded</h3>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Launched in September 2011 with about <strong>12 students</strong> in response to strong parent demand for continuity beyond primary level.</p>
+                </div>
+              </div>
+              <div class="flex gap-4 bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
+                <div class="shrink-0 w-16 h-12 rounded-lg bg-goldbrand text-navy-dark font-extrabold text-sm flex items-center justify-center">Today</div>
+                <div>
+                  <h3 class="font-bold text-navy text-sm sm:text-base">Bilal Ibn Rabbah Islamic Centre</h3>
+                  <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Headquartered off Kuta Road, Akosa Area, Ileogbo—serving Creche, Nursery, Primary, JSS, and SSS learners.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vision, Mission, Core Values -->
+          <div class="lg:col-span-6 space-y-6">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="bg-white rounded-2xl p-6 border-t-4 border-navy shadow-sm">
+                <h3 class="text-lg font-bold text-navy">Our Vision</h3>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                  To become a leading Islamic school in the nation following the Qur’ān and Sunnah in accordance with the understanding of the Salaf—producing well-educated role models and leaders for humanity.
+                </p>
+              </div>
+              <div class="bg-white rounded-2xl p-6 border-t-4 border-emeraldbrand shadow-sm">
+                <h3 class="text-lg font-bold text-navy">Our Mission</h3>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                  To draw together parents, staff, and the community to support students as they acquire the knowledge and skills needed to succeed in this life and the Hereafter.
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+              <h3 class="text-lg font-bold text-navy mb-4">Our Core Values</h3>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-sm">
+                <div class="p-3 rounded-xl bg-skyaccent-pale">
+                  <span class="block font-bold text-navy">Faith (Īmān)</span>
+                  <span class="text-xs text-slate-600">Qur’ān &amp; Sunnah guide us.</span>
+                </div>
+                <div class="p-3 rounded-xl bg-skyaccent-pale">
+                  <span class="block font-bold text-navy">Knowledge (‘Ilm)</span>
+                  <span class="text-xs text-slate-600">Secular &amp; Islamic excellence.</span>
+                </div>
+                <div class="p-3 rounded-xl bg-skyaccent-pale">
+                  <span class="block font-bold text-navy">Character (Akhlāq)</span>
+                  <span class="text-xs text-slate-600">Honesty, respect &amp; humility.</span>
+                </div>
+                <div class="p-3 rounded-xl bg-skyaccent-pale">
+                  <span class="block font-bold text-navy">Service</span>
+                  <span class="text-xs text-slate-600">Benefiting family &amp; ummah.</span>
+                </div>
+                <div class="p-3 rounded-xl bg-skyaccent-pale">
+                  <span class="block font-bold text-navy">Excellence (Iḥsān)</span>
+                  <span class="text-xs text-slate-600">High standards in all we do.</span>
+                </div>
+                <div class="p-3 rounded-xl bg-skyaccent-pale">
+                  <span class="block font-bold text-navy">Care</span>
+                  <span class="text-xs text-slate-600">Safe, orderly &amp; nurturing.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Governance & Leadership Messages -->
+    <section id="leadership" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="inline-block px-3 py-1 rounded-full bg-skyaccent-soft text-navy font-semibold text-xs uppercase tracking-wider">Ownership &amp; Accountability</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-navy">Governance &amp; Leadership</h2>
+          <p class="mt-3 text-slate-600">Guided by a written Establishment Law, Daar-ul-Hikmah is managed as a community trust (amānah)—not for private profit.</p>
+        </div>
+
+        <!-- Governance Pillars -->
+        <div class="mt-10 grid sm:grid-cols-3 gap-5">
+          <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50">
+            <h3 class="font-bold text-navy text-lg">MSSN Executive (Proprietor)</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Appoints the School Management Board, receives annual reports, and safeguards the school’s founding vision and mission.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50">
+            <h3 class="font-bold text-navy text-lg">School Management Board (SMB)</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Oversees day-to-day governance, staff recruitment, budgeting, infrastructure, and statutory committees.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50">
+            <h3 class="font-bold text-navy text-lg">PTA &amp; School Heads</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Parents, guardians, Principal, and Head Teacher partner closely to support academic progress, welfare, and discipline.</p>
+          </div>
+        </div>
+
+        <!-- Interactive Leadership Messages Tabs -->
+        <div class="mt-12 max-w-4xl mx-auto bg-skyaccent-pale rounded-3xl p-6 sm:p-8 border border-skyaccent/70 shadow-sm">
+          <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-6" role="tablist" aria-label="Leadership Messages">
+            <button type="button" role="tab" aria-selected="true" data-leader-tab="proprietor" class="leader-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-navy text-white shadow-sm transition">
+              Proprietor’s Message
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-leader-tab="principal" class="leader-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-navy border border-navy/15 hover:bg-skyaccent-soft transition">
+              Principal’s Welcome
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-leader-tab="headteacher" class="leader-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-navy border border-navy/15 hover:bg-skyaccent-soft transition">
+              Head Teacher’s Welcome
+            </button>
+          </div>
+
+          <div id="leader-proprietor" class="leader-panel tab-panel bg-white rounded-2xl p-6 sm:p-8 border border-slate-200">
+            <p class="text-slate-700 leading-relaxed text-sm sm:text-base">
+              “When the Muslim Students’ Society of Nigeria, Ileogbo Central Branch, opened Daar-ul-Hikmah in 2007 with a handful of pupils, we were driven by a simple conviction: that our children deserve an education that feeds both the mind and the soul. By the grace of Allah, what began as a nursery and primary school is now a group of schools serving children up to senior secondary level. To every parent who has placed their child in our care: thank you for your trust.”
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-100 font-bold text-navy text-sm">— The Executive, MSSN Ileogbo Central Branch</div>
+          </div>
+
+          <div id="leader-principal" class="leader-panel tab-panel hidden bg-white rounded-2xl p-6 sm:p-8 border border-slate-200">
+            <p class="text-slate-700 leading-relaxed text-sm sm:text-base">
+              “Assalāmu ‘alaykum wa raḥmatullāhi wa barakātuh, and welcome to the secondary section of Daar-ul-Hikmah Group of Schools. Our students follow a full secondary curriculum across the Arts, Commercial, and Science streams while deepening their knowledge of the Qur’ān, Arabic, and the Islamic sciences. We prepare them thoroughly for WAEC, NECO, and the tests of adult life: integrity, responsibility, and service.”
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-100 font-bold text-navy text-sm">— Principal, Daar-ul-Hikmah Comprehensive College</div>
+          </div>
+
+          <div id="leader-headteacher" class="leader-panel tab-panel hidden bg-white rounded-2xl p-6 sm:p-8 border border-slate-200">
+            <p class="text-slate-700 leading-relaxed text-sm sm:text-base">
+              “A warm welcome to our nursery and primary section, where your child’s learning journey begins. In our caring and secure classrooms, young children learn to read, write, and reason—while loving the Qur’ān, learning their du‘ās, and treating others with kindness. Our aim is that every child leaves each day a little more curious, more capable, and closer to Allah.”
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-100 font-bold text-navy text-sm">— Head Teacher, Nursery &amp; Primary Section</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Academics & School-Based Islamic Subjects -->
+    <section id="academics" class="py-16 sm:py-20 bg-navy text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-goldbrand-light font-semibold text-xs uppercase tracking-wider border border-goldbrand/40">Integrated Curriculum</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold">Academics &amp; Islamic Studies</h2>
+          <p class="mt-3 text-skyaccent-soft/90">Two curricula, one child—planned together, timetabled together, and valued equally.</p>
+        </div>
+
+        <!-- Academic Tabs -->
+        <div class="mt-10 flex flex-wrap justify-center gap-2 sm:gap-3" role="tablist" aria-label="Academic Stages">
+          <button type="button" data-acad-tab="early" class="acad-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-goldbrand text-navy-dark shadow-sm transition">Early Years</button>
+          <button type="button" data-acad-tab="primary" class="acad-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition">Primary School</button>
+          <button type="button" data-acad-tab="jss" class="acad-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition">Junior Secondary (JSS)</button>
+          <button type="button" data-acad-tab="sss" class="acad-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition">Senior Secondary (SSS)</button>
+          <button type="button" data-acad-tab="islamic" class="acad-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition">Islamic &amp; Arabic</button>
+        </div>
+
+        <!-- Academic Panels -->
+        <div class="mt-8 bg-white text-slate-800 rounded-3xl p-6 sm:p-10 shadow-xl">
+          <div id="acad-early" class="acad-panel tab-panel grid md:grid-cols-2 gap-6 items-center">
+            <div>
+              <h3 class="text-2xl font-extrabold text-navy">Early Years — Creche, Daycare, Nursery &amp; KG</h3>
+              <p class="mt-3 text-slate-600 leading-relaxed">Safe, warm, and stimulating care where young learners build literacy and numeracy foundations through structured play alongside their first steps in Arabic, Islamic studies, and Qur’ān.</p>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5"><span class="text-emeraldbrand font-bold">✓</span> Nurturing care for creche and daycare children</li>
+              <li class="flex items-start gap-2.5"><span class="text-emeraldbrand font-bold">✓</span> Kindergarten &amp; nursery classes rich in reading, numbers, and writing</li>
+              <li class="flex items-start gap-2.5"><span class="text-emeraldbrand font-bold">✓</span> Islamic etiquette, simple du‘ās, rhythms, and Qur’ān</li>
+              <li class="flex items-start gap-2.5"><span class="text-emeraldbrand font-bold">✓</span> Social and health habits for confident growth</li>
+            </ul>
+          </div>
+
+          <div id="acad-primary" class="acad-panel tab-panel hidden grid md:grid-cols-2 gap-6 items-center">
+            <div>
+              <h3 class="text-2xl font-extrabold text-navy">Primary School (Primary 1–5)</h3>
+              <p class="mt-3 text-slate-600 leading-relaxed">Strong core skills in English, Mathematics, Basic Science &amp; Technology, National Values, and Pre-Vocational Studies—integrated daily with Arabic, Islamic Studies, and Qur’ān.</p>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5"><span class="text-emeraldbrand font-bold">✓</span> Full national curriculum with Yoruba, CCA &amp; ICT</li>
+              <li class="flex items-start gap-2.5"><span class="text-emeraldbrand font-bold">✓</span> Verbal &amp; Quantitative Reasoning integrated into core lessons</li>
+              <li class="flex items-start gap-2.5"><span class="text-emeraldbrand font-bold">✓</span> Dedicated reading-culture periods and guided library time</li>
+              <li class="flex items-start gap-2.5"><span class="text-emeraldbrand font-bold">✓</span> Regular continuous assessment and parent feedback</li>
+            </ul>
+          </div>
+
+          <div id="acad-jss" class="acad-panel tab-panel hidden grid md:grid-cols-2 gap-6 items-center">
+            <div>
+              <h3 class="text-2xl font-extrabold text-navy">Junior Secondary School (JSS 1–3)</h3>
+              <p class="mt-3 text-slate-600 leading-relaxed">Comprehensive preparation for the Basic Education Certificate Examination (BECE) while grounding students in Arabic, Tawḥīd wa Fiqh, and Qur’ān wa Ḥadīth.</p>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5"><span class="text-emeraldbrand font-bold">✓</span> Mathematics, English, BST, National Values, PVS &amp; Business Studies</li>
+              <li class="flex items-start gap-2.5"><span class="text-emeraldbrand font-bold">✓</span> IRS, Yoruba, CCA, and practical ICT skills</li>
+              <li class="flex items-start gap-2.5"><span class="text-emeraldbrand font-bold">✓</span> Weekly Computer-Based Testing (CBT) assessments</li>
+              <li class="flex items-start gap-2.5"><span class="text-emeraldbrand font-bold">✓</span> Academic guidance into SSS Arts, Commercial, or Science streams</li>
+            </ul>
+          </div>
+
+          <div id="acad-sss" class="acad-panel tab-panel hidden">
+            <h3 class="text-2xl font-extrabold text-navy">Senior Secondary School (SSS 1–3)</h3>
+            <p class="mt-2 text-slate-600 text-sm sm:text-base">All students take a common core (English, Mathematics, Civic Education, a Trade Subject, and Reading Culture) while specialising in one of three streams for WAEC &amp; NECO:</p>
+            <div class="mt-6 grid sm:grid-cols-3 gap-4">
+              <div class="p-5 rounded-2xl bg-skyaccent-pale border border-skyaccent">
+                <h4 class="font-bold text-navy text-lg">Arts Stream</h4>
+                <p class="mt-2 text-xs sm:text-sm text-slate-600">Literature-in-English, Government, Economics, IRS, Yoruba, and related humanities.</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-goldbrand-soft border border-goldbrand/30">
+                <h4 class="font-bold text-navy text-lg">Commercial Stream</h4>
+                <p class="mt-2 text-xs sm:text-sm text-slate-600">Financial Accounting, Commerce, Economics, Agricultural Science, and Yoruba.</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-emeraldbrand/[0.06] border border-emeraldbrand/25">
+                <h4 class="font-bold text-navy text-lg">Science Stream</h4>
+                <p class="mt-2 text-xs sm:text-sm text-slate-600">Chemistry, Biology, Physics, Agric. Science, Geography, and Further Mathematics.</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="acad-islamic" class="acad-panel tab-panel hidden">
+            <h3 class="text-2xl font-extrabold text-navy">School-Based Islamic &amp; Arabic Subjects</h3>
+            <p class="mt-2 text-slate-600 text-sm sm:text-base">Taught by experienced and competent scholars, enriched with evening/weekend Arabic classes and weekly Usrah circles:</p>
+            <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div class="p-4 rounded-2xl bg-skyaccent-pale border border-slate-200">
+                <h4 class="font-bold text-navy">Lughatul-‘Arabiyyah</h4>
+                <p class="mt-1 text-xs text-slate-600">Arabic language opening the door to the Qur’ān and Islamic scholarship.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-skyaccent-pale border border-slate-200">
+                <h4 class="font-bold text-navy">Tawḥīd wa Fiqh</h4>
+                <p class="mt-1 text-xs text-slate-600">Sound Islamic belief and jurisprudence so students worship upon knowledge.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-skyaccent-pale border border-slate-200">
+                <h4 class="font-bold text-navy">Qur’ān wa Ḥadīth</h4>
+                <p class="mt-1 text-xs text-slate-600">Recitation, memorisation, and understanding of prophetic guidance.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-skyaccent-pale border border-slate-200">
+                <h4 class="font-bold text-navy">Weekly Usrah</h4>
+                <p class="mt-1 text-xs text-slate-600">Small mentoring circles nurturing honesty, humility, and good character.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Islamic Life, Character & Facilities -->
+    <section id="facilities" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="inline-block px-3 py-1 rounded-full bg-skyaccent-soft text-navy font-semibold text-xs uppercase tracking-wider">Campus Life &amp; Environment</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-navy">Islamic Life &amp; Facilities</h2>
+          <p class="mt-3 text-slate-600">Faith is woven into the daily rhythm of school life alongside modern learning and assessment spaces.</p>
+        </div>
+
+        <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="p-6 rounded-2xl border border-slate-200 hover:border-navy/40 transition shadow-sm">
+            <div class="text-emeraldbrand font-extrabold text-sm uppercase tracking-wide">Spiritual Rhythm</div>
+            <h3 class="mt-2 text-lg font-bold text-navy">Morning Assembly &amp; Daily Ṣalāh</h3>
+            <p class="mt-2 text-sm text-slate-600">Every day begins with morning adhkār, prayers, anthems, and a moral talk—complemented by congregational Ṣalāh and Friday Jumu‘ah.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-slate-200 hover:border-navy/40 transition shadow-sm">
+            <div class="text-emeraldbrand font-extrabold text-sm uppercase tracking-wide">Character Building</div>
+            <h3 class="mt-2 text-lg font-bold text-navy">Usrah &amp; School Imam Guidance</h3>
+            <p class="mt-2 text-sm text-slate-600">Our School Imam and counselling committee lead weekly Usrah circles, moral mentoring, and character recognition awards.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-slate-200 hover:border-navy/40 transition shadow-sm">
+            <div class="text-navy font-extrabold text-sm uppercase tracking-wide">Co-Curricular</div>
+            <h3 class="mt-2 text-lg font-bold text-navy">Debate, Quizzes &amp; Competitions</h3>
+            <p class="mt-2 text-sm text-slate-600">Friday debates, essay contests, and external competitions sharpen critical thinking, confident speech, and healthy ambition.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-slate-200 hover:border-navy/40 transition shadow-sm">
+            <div class="text-navy font-extrabold text-sm uppercase tracking-wide">Technology</div>
+            <h3 class="mt-2 text-lg font-bold text-navy">ICT Suite &amp; Weekly CBT</h3>
+            <p class="mt-2 text-sm text-slate-600">Practical ICT training and Computer-Based Testing prepare students to thrive in a digital world and national exams.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-slate-200 hover:border-navy/40 transition shadow-sm">
+            <div class="text-navy font-extrabold text-sm uppercase tracking-wide">Academic Spaces</div>
+            <h3 class="mt-2 text-lg font-bold text-navy">Science Labs &amp; Library</h3>
+            <p class="mt-2 text-sm text-slate-600">Equipped laboratories for hands-on practical learning and dedicated reading-culture library spaces to build lifelong readers.</p>
+          </div>
+          <div class="p-6 rounded-2xl border border-slate-200 hover:border-navy/40 transition shadow-sm">
+            <div class="text-goldbrand font-extrabold text-sm uppercase tracking-wide">Well-being</div>
+            <h3 class="mt-2 text-lg font-bold text-navy">Sports, Health &amp; Safe Campus</h3>
+            <p class="mt-2 text-sm text-slate-600">Clean water, sanitation, first-aid provision, sports activities, and secure surroundings keep every learner safe and active.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Admissions & Interactive FAQ -->
+    <section id="admissions" class="py-16 sm:py-20 bg-skyaccent-pale">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <!-- Admission Steps & Checklist -->
+          <div class="lg:col-span-6">
+            <span class="inline-block px-3 py-1 rounded-full bg-white text-emeraldbrand font-semibold text-xs uppercase tracking-wider border border-emeraldbrand/25">Admissions Open</span>
+            <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-navy">Join Daar-ul-Hikmah</h2>
+            <p class="mt-3 text-slate-700 leading-relaxed">We welcome families seeking balanced, faith-centred education across Creche, Nursery, Primary, JSS, and SSS.</p>
+
+            <ol class="mt-6 space-y-3">
+              <li class="flex gap-3 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                <span class="shrink-0 w-7 h-7 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center">1</span>
+                <span class="text-sm text-slate-700">Obtain an admission form from the school office at Bilal Ibn Rabbah Islamic Centre.</span>
+              </li>
+              <li class="flex gap-3 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                <span class="shrink-0 w-7 h-7 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center">2</span>
+                <span class="text-sm text-slate-700">Complete and submit the form with the required supporting documents.</span>
+              </li>
+              <li class="flex gap-3 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                <span class="shrink-0 w-7 h-7 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center">3</span>
+                <span class="text-sm text-slate-700">Your child sits a short, friendly placement assessment for their class level.</span>
+              </li>
+              <li class="flex gap-3 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                <span class="shrink-0 w-7 h-7 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center">4</span>
+                <span class="text-sm text-slate-700">Receive your offer of admission and complete fee settlement.</span>
+              </li>
+              <li class="flex gap-3 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                <span class="shrink-0 w-7 h-7 rounded-full bg-emeraldbrand text-white text-xs font-bold flex items-center justify-center">5</span>
+                <span class="text-sm text-slate-700">Welcome to the Daar-ul-Hikmah family!</span>
+              </li>
+            </ol>
+
+            <div class="mt-6 bg-white rounded-2xl p-5 border border-slate-200">
+              <h3 class="font-bold text-navy text-sm uppercase tracking-wider mb-3">What to Bring</h3>
+              <ul class="grid sm:grid-cols-2 gap-2 text-sm text-slate-700">
+                <li>• Completed admission form</li>
+                <li>• Birth certificate / age declaration</li>
+                <li>• Recent passport photographs</li>
+                <li>• Previous school / transfer report</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Interactive FAQ Accordion -->
+          <div class="lg:col-span-6">
+            <h3 class="text-2xl font-extrabold text-navy mb-5">Frequently Asked Questions</h3>
+            <div class="space-y-3">
+              <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between px-5 py-4 text-left font-bold text-navy text-sm sm:text-base hover:bg-skyaccent-pale/50 transition">
+                  <span>When can my child start?</span>
+                  <svg class="faq-chevron w-5 h-5 text-navy transition-transform shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="faq-content">
+                  <p class="px-5 pb-4 text-sm text-slate-600 leading-relaxed">Admissions are open for the coming session across Creche, Nursery, Primary, JSS, and SSS. Mid-year places may also be available—contact the school office to check current spaces.</p>
+                </div>
+              </div>
+
+              <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between px-5 py-4 text-left font-bold text-navy text-sm sm:text-base hover:bg-skyaccent-pale/50 transition">
+                  <span>What curriculum does Daar-ul-Hikmah follow?</span>
+                  <svg class="faq-chevron w-5 h-5 text-navy transition-transform shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="faq-content">
+                  <p class="px-5 pb-4 text-sm text-slate-600 leading-relaxed">We deliver the complete Nigerian national curriculum fully integrated with Qur’ān, Arabic, Tawḥīd wa Fiqh, and Islamic Studies—preparing students for BECE, WAEC, and NECO examinations.</p>
+                </div>
+              </div>
+
+              <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between px-5 py-4 text-left font-bold text-navy text-sm sm:text-base hover:bg-skyaccent-pale/50 transition">
+                  <span>How do I check my child’s termly result online?</span>
+                  <svg class="faq-chevron w-5 h-5 text-navy transition-transform shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="faq-content">
+                  <p class="px-5 pb-4 text-sm text-slate-600 leading-relaxed">Scroll to our <strong>Online Portals</strong> section and tap either Result Portal 1 (Klacify) or Result Portal 2 (iPortal) to view report sheets securely.</p>
+                </div>
+              </div>
+
+              <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between px-5 py-4 text-left font-bold text-navy text-sm sm:text-base hover:bg-skyaccent-pale/50 transition">
+                  <span>Are school fees payable in instalments?</span>
+                  <svg class="faq-chevron w-5 h-5 text-navy transition-transform shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="faq-content">
+                  <p class="px-5 pb-4 text-sm text-slate-600 leading-relaxed">Yes, fees are structured to help families plan comfortably across the term. Please contact the school bursary/office directly for the current fee schedule for your child’s class.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Gallery (Wired to GitHub Images/ folder with graceful SVG fallback) -->
+    <section id="gallery" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="inline-block px-3 py-1 rounded-full bg-skyaccent-soft text-navy font-semibold text-xs uppercase tracking-wider">Life at Daar-ul-Hikmah</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-navy">School Gallery</h2>
+          <p class="mt-3 text-slate-600 text-sm sm:text-base">Glimpses of our campus, learning spaces, mosque, and student achievements. (Drop your <code class="px-1.5 py-0.5 rounded bg-slate-100 text-navy font-mono text-xs">Images/</code> folder into GitHub to display live photos automatically.)</p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Helper Card Pattern: Images/mosque.jpg -->
+          <figure class="group rounded-2xl overflow-hidden border border-slate-200 bg-skyaccent-pale shadow-sm">
+            <div class="aspect-[4/3] relative overflow-hidden bg-navy/10">
+              <img src="Images/mosque.jpg" alt="School Mosque" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="hidden absolute inset-0 flex-col items-center justify-center p-4 text-center bg-gradient-to-br from-skyaccent-pale to-skyaccent/60 text-navy">
+                <svg class="w-10 h-10 mb-2 opacity-70" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-5h6v5"/></svg>
+                <span class="text-xs font-mono opacity-80">Images/mosque.jpg</span>
+              </div>
+            </div>
+            <figcaption class="p-3.5 text-sm font-semibold text-navy">School Mosque &amp; Prayer Ground</figcaption>
+          </figure>
+
+          <figure class="group rounded-2xl overflow-hidden border border-slate-200 bg-skyaccent-pale shadow-sm">
+            <div class="aspect-[4/3] relative overflow-hidden bg-navy/10">
+              <img src="Images/mosque2.jpg" alt="Islamic Centre Mosque" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="hidden absolute inset-0 flex-col items-center justify-center p-4 text-center bg-gradient-to-br from-skyaccent-pale to-skyaccent/60 text-navy">
+                <svg class="w-10 h-10 mb-2 opacity-70" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V9l7-5 7 5v12"/></svg>
+                <span class="text-xs font-mono opacity-80">Images/mosque2.jpg</span>
+              </div>
+            </div>
+            <figcaption class="p-3.5 text-sm font-semibold text-navy">Bilal Ibn Rabbah Centre</figcaption>
+          </figure>
+
+          <figure class="group rounded-2xl overflow-hidden border border-slate-200 bg-skyaccent-pale shadow-sm">
+            <div class="aspect-[4/3] relative overflow-hidden bg-navy/10">
+              <img src="Images/tafis class.jpg" alt="Tahfiz Class" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="hidden absolute inset-0 flex-col items-center justify-center p-4 text-center bg-gradient-to-br from-emeraldbrand/10 to-skyaccent/50 text-navy">
+                <svg class="w-10 h-10 mb-2 opacity-70" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253"/></svg>
+                <span class="text-xs font-mono opacity-80">Images/tafis class.jpg</span>
+              </div>
+            </div>
+            <figcaption class="p-3.5 text-sm font-semibold text-navy">Qur’ān &amp; Taḥfīẓ Class</figcaption>
+          </figure>
+
+          <figure class="group rounded-2xl overflow-hidden border border-slate-200 bg-skyaccent-pale shadow-sm">
+            <div class="aspect-[4/3] relative overflow-hidden bg-navy/10">
+              <img src="Images/taafis student.jpg" alt="Tahfiz Students" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="hidden absolute inset-0 flex-col items-center justify-center p-4 text-center bg-gradient-to-br from-emeraldbrand/10 to-skyaccent/50 text-navy">
+                <svg class="w-10 h-10 mb-2 opacity-70" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857"/></svg>
+                <span class="text-xs font-mono opacity-80">Images/taafis student.jpg</span>
+              </div>
+            </div>
+            <figcaption class="p-3.5 text-sm font-semibold text-navy">Taḥfīẓ &amp; Moral Excellence</figcaption>
+          </figure>
+
+          <figure class="group rounded-2xl overflow-hidden border border-slate-200 bg-skyaccent-pale shadow-sm">
+            <div class="aspect-[4/3] relative overflow-hidden bg-navy/10">
+              <img src="Images/award.jpg" alt="Award Ceremony" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="hidden absolute inset-0 flex-col items-center justify-center p-4 text-center bg-gradient-to-br from-goldbrand-soft to-skyaccent/50 text-navy">
+                <svg class="w-10 h-10 mb-2 opacity-70" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <span class="text-xs font-mono opacity-80">Images/award.jpg</span>
+              </div>
+            </div>
+            <figcaption class="p-3.5 text-sm font-semibold text-navy">Student Awards &amp; Achievements</figcaption>
+          </figure>
+
+          <figure class="group rounded-2xl overflow-hidden border border-slate-200 bg-skyaccent-pale shadow-sm">
+            <div class="aspect-[4/3] relative overflow-hidden bg-navy/10">
+              <img src="Images/gov build.jpg" alt="School Building" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="hidden absolute inset-0 flex-col items-center justify-center p-4 text-center bg-gradient-to-br from-skyaccent-pale to-skyaccent/60 text-navy">
+                <svg class="w-10 h-10 mb-2 opacity-70" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5"/></svg>
+                <span class="text-xs font-mono opacity-80">Images/gov build.jpg</span>
+              </div>
+            </div>
+            <figcaption class="p-3.5 text-sm font-semibold text-navy">Classroom Block &amp; Campus</figcaption>
+          </figure>
+
+          <figure class="group rounded-2xl overflow-hidden border border-slate-200 bg-skyaccent-pale shadow-sm sm:col-span-2 lg:col-span-2">
+            <div class="aspect-[16/7] relative overflow-hidden bg-navy/10">
+              <img src="Images/flyer.jpg" alt="Daar-ul-Hikmah Admissions Flyer" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="hidden absolute inset-0 flex-col items-center justify-center p-4 text-center bg-gradient-to-r from-navy to-navy-light text-white">
+                <span class="text-sm font-bold text-goldbrand-light">Admissions Open — Nursery, Primary &amp; Secondary</span>
+                <span class="text-xs font-mono opacity-80 mt-1">Images/flyer.jpg</span>
+              </div>
+            </div>
+            <figcaption class="p-3.5 text-sm font-semibold text-navy">Official School Flyer &amp; Announcements</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Contact Us -->
+    <section id="contact" class="py-16 sm:py-20 bg-skyaccent-pale">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="inline-block px-3 py-1 rounded-full bg-white text-navy font-semibold text-xs uppercase tracking-wider border border-skyaccent">Get In Touch</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-navy">Contact Us</h2>
+          <p class="mt-3 text-slate-600">Whether you are exploring admissions, have a question, or would like to visit our campus, our door is open.</p>
+        </div>
+
+        <div class="mt-12 grid lg:grid-cols-12 gap-8 items-start">
+          <!-- Contact Info Card -->
+          <div class="lg:col-span-5 bg-navy text-white rounded-3xl p-6 sm:p-8 shadow-xl space-y-6">
+            <div>
+              <h3 class="text-xl font-bold text-goldbrand-light">Headquarters Address</h3>
+              <p class="mt-2 text-sm text-skyaccent-soft/95 leading-relaxed">
+                Daar-ul-Hikmah Group of Schools,<br />
+                Bilal Ibn Rabbah Islamic Centre,<br />
+                Off Kuta Road, Akosa Area, Ileogbo,<br />
+                Aiyedire Local Government, Osun State, Nigeria.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="text-sm font-bold uppercase tracking-wider text-goldbrand-light">Telephone / Enquiries</h3>
+              <div class="mt-2 flex flex-col gap-1.5 text-sm">
+                <a href="tel:08165634210" class="hover:text-goldbrand-light transition">08165634210</a>
+                <a href="tel:09137132314" class="hover:text-goldbrand-light transition">09137132314</a>
+                <a href="tel:08135303381" class="hover:text-goldbrand-light transition">08135303381</a>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="text-sm font-bold uppercase tracking-wider text-goldbrand-light">E-mail Address</h3>
+              <a href="mailto:daarulhikmahschool@gmail.com" class="mt-2 inline-block text-sm hover:text-goldbrand-light transition break-all">
+                daarulhikmahschool@gmail.com
+              </a>
+            </div>
+
+            <div class="pt-4 border-t border-white/15 text-xs text-skyaccent-soft/80">
+              Owned and managed by the Muslim Students’ Society of Nigeria (MSSN), Ileogbo Central Branch.
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+            <h3 class="text-xl font-bold text-navy mb-5">Send Us a Message</h3>
+            <form id="contactForm" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="fullName" class="block text-xs font-semibold text-slate-700 mb-1">Full Name</label>
+                  <input id="fullName" name="fullName" type="text" required placeholder="e.g. Abdullah Yusuf" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy" />
+                </div>
+                <div>
+                  <label for="email" class="block text-xs font-semibold text-slate-700 mb-1">E-mail Address</label>
+                  <input id="email" name="email" type="email" required placeholder="you@example.com" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="phone" class="block text-xs font-semibold text-slate-700 mb-1">Telephone Number</label>
+                  <input id="phone" name="phone" type="tel" placeholder="080..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy" />
+                </div>
+                <div>
+                  <label for="role" class="block text-xs font-semibold text-slate-700 mb-1">I am a...</label>
+                  <select id="role" name="role" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy">
+                    <option value="Prospective parent">Prospective parent</option>
+                    <option value="Current parent">Current parent</option>
+                    <option value="Visitor">Visitor</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="subject" class="block text-xs font-semibold text-slate-700 mb-1">Subject</label>
+                <input id="subject" name="subject" type="text" required placeholder="Admission enquiry, portal help, etc." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy" />
+              </div>
+
+              <div>
+                <label for="message" class="block text-xs font-semibold text-slate-700 mb-1">Your Message</label>
+                <textarea id="message" name="message" rows="4" required placeholder="Write your message here..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy"></textarea>
+              </div>
+
+              <button type="submit" class="w-full sm:w-auto px-8 py-3 rounded-xl bg-navy text-white font-semibold text-sm hover:bg-navy-dark shadow-sm transition">
+                Send Message
+              </button>
+            </form>
+
+            <!-- Inline Confirmation Box (No alert()) -->
+            <div id="formSuccess" class="hidden mt-5 p-4 rounded-xl bg-emeraldbrand/10 border border-emeraldbrand/30 text-emeraldbrand text-sm font-medium">
+              Jazākum Allāhu khayran — thank you for reaching out. We have received your message and will respond as soon as we can, in shā’ Allāh.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-navy-dark text-skyaccent-soft py-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-8 pb-8 border-b border-white/10">
+        <div class="md:col-span-5">
+          <div class="flex items-center gap-3">
+            <span class="font-arabic text-2xl text-goldbrand-light">دار الحكمة</span>
+            <span class="text-white font-bold text-lg">Daar-ul-Hikmah Group of Schools</span>
+          </div>
+          <p class="mt-3 text-sm text-skyaccent-soft/80 leading-relaxed max-w-md">
+            Raising knowledgeable minds and faithful hearts — an Islamic nursery, primary, and secondary school in Ileogbo, Osun State, owned by MSSN Ileogbo Central Branch.
+          </p>
+        </div>
+
+        <div class="md:col-span-3">
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-skyaccent-soft/80">
+            <li><a href="#about" class="hover:text-goldbrand-light transition">About Us</a></li>
+            <li><a href="#academics" class="hover:text-goldbrand-light transition">Academics</a></li>
+            <li><a href="#admissions" class="hover:text-goldbrand-light transition">Admissions</a></li>
+            <li><a href="#facilities" class="hover:text-goldbrand-light transition">Islamic Life &amp; Facilities</a></li>
+            <li><a href="#contact" class="hover:text-goldbrand-light transition">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4">
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Online Portals</h4>
+          <ul class="space-y-2 text-sm text-skyaccent-soft/80">
+            <li><a href="https://daarulhikmahschool-code.github.io/Daar-ul-Hikmah-learning-portal/" target="_blank" rel="noopener noreferrer" class="hover:text-goldbrand-light transition">Learning Portal ↗</a></li>
+            <li><a href="https://app.klacify.com.ng/resultchecker/student.php?u=4365" target="_blank" rel="noopener noreferrer" class="hover:text-goldbrand-light transition">Result Checker (Klacify) ↗</a></li>
+            <li><a href="https://daar-ul-hikmah-group-of-schools-ileogbo.iportal.com.ng" target="_blank" rel="noopener noreferrer" class="hover:text-goldbrand-light transition">Result Checker (iPortal) ↗</a></li>
+            <li><a href="https://app.klacify.com.ng/startcbt/guest.php" target="_blank" rel="noopener noreferrer" class="hover:text-goldbrand-light transition">CBT Examination Portal ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-skyaccent-soft/75 text-center sm:text-left">
+        <p>© 2026 Daar-ul-Hikmah Group of Schools, Ileogbo. Owned and managed by MSSN Ileogbo Central Branch.</p>
+        <p class="italic text-goldbrand-light/90">Subḥānaka Allāhumma wa biḥamdik.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    (function () {
+      // 1. Mobile Navigation Toggle
+      const menuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const iconOpen = document.getElementById('menuIconOpen');
+      const iconClose = document.getElementById('menuIconClose');
+
+      function toggleMobileMenu(forceClose = false) {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        const nextOpen = forceClose ? false : !isOpen;
+        mobileMenu.classList.toggle('hidden', !nextOpen);
+        iconOpen.classList.toggle('hidden', nextOpen);
+        iconClose.classList.toggle('hidden', !nextOpen);
+        menuBtn.setAttribute('aria-expanded', String(nextOpen));
+      }
+
+      if (menuBtn) {
+        menuBtn.addEventListener('click', () => toggleMobileMenu());
+      }
+      document.querySelectorAll('.mobile-link').forEach((link) => {
+        link.addEventListener('click', () => toggleMobileMenu(true));
+      });
+
+      // 2. Leadership Messages Tabs
+      const leaderBtns = document.querySelectorAll('.leader-tab-btn');
+      const leaderPanels = document.querySelectorAll('.leader-panel');
+
+      leaderBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-leader-tab');
+          leaderBtns.forEach((b) => {
+            const active = b === btn;
+            b.setAttribute('aria-selected', String(active));
+            b.className = active
+              ? 'leader-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-navy text-white shadow-sm transition'
+              : 'leader-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white text-navy border border-navy/15 hover:bg-skyaccent-soft transition';
+          });
+          leaderPanels.forEach((panel) => {
+            panel.classList.toggle('hidden', panel.id !== `leader-${target}`);
+          });
+        });
+      });
+
+      // 3. Academics Stage Tabs
+      const acadBtns = document.querySelectorAll('.acad-tab-btn');
+      const acadPanels = document.querySelectorAll('.acad-panel');
+
+      acadBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-acad-tab');
+          acadBtns.forEach((b) => {
+            const active = b === btn;
+            b.className = active
+              ? 'acad-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-goldbrand text-navy-dark shadow-sm transition'
+              : 'acad-tab-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition';
+          });
+          acadPanels.forEach((panel) => {
+            panel.classList.toggle('hidden', panel.id !== `acad-${target}`);
+          });
+        });
+      });
+
+      // 4. FAQ Accordion
+      document.querySelectorAll('.faq-trigger').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const item = trigger.closest('.faq-item');
+          const wasOpen = item.classList.contains('open');
+          document.querySelectorAll('.faq-item').forEach((el) => el.classList.remove('open'));
+          if (!wasOpen) item.classList.add('open');
+        });
+      });
+
+      // 5. Contact Form Submission Feedback
+      const contactForm = document.getElementById('contactForm');
+      const formSuccess = document.getElementById('formSuccess');
+
+      if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          formSuccess.classList.remove('hidden');
+          contactForm.reset();
+          formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
