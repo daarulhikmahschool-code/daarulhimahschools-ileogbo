@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Tutorials &amp; Auto-Quiz | Daar-ul-Hikmah Group of Schools, Ileogbo</title>
+  <meta name="description" content="Free tutorials and instant auto-graded practice quizzes for Daar-ul-Hikmah Group of Schools, Ileogbo." />
+
+  <link rel="icon" type="image/webp" sizes="32x32" href="./logo.webp?v=3" />
+  <link rel="shortcut icon" href="./logo.webp?v=3" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { DEFAULT: '#1e3a5f', dark: '#152c4a', light: '#294c7a' },
+            skyaccent: { DEFAULT: '#b8d8e8', soft: '#dbeafe', pale: '#f0f7fc' },
+            emeraldbrand: { DEFAULT: '#0f5132', light: '#198754' },
+            goldbrand: { DEFAULT: '#d4a017', light: '#f0c850', soft: '#fdf6e2' },
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            arabic: ['Amiri', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col">
+  <!-- Header -->
+  <header class="bg-navy-dark text-white border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
+      <a href="./index.html" class="flex items-center gap-3">
+        <img src="./logo.webp?v=3" alt="Daar-ul-Hikmah Crest" class="w-11 h-11 rounded-full bg-white p-0.5 object-contain" />
+        <div>
+          <p class="font-bold text-sm sm:text-base leading-tight">Daar-ul-Hikmah Group of Schools</p>
+          <p class="text-xs text-skyaccent-soft">Ileogbo &bull; Free Tutorials &amp; Auto-Quiz</p>
+        </div>
+      </a>
+      <nav class="flex items-center gap-3 text-sm">
+        <a href="./index.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 transition">Home</a>
+        <a href="https://daarulhikmahschool-code.github.io/Daar-ul-Hikmah-learning-portal/" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-goldbrand text-navy-dark font-semibold hover:bg-goldbrand-light transition">Learning Portal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl w-full mx-auto px-4 py-8 flex-1 space-y-6">
+    <!-- Setup Card -->
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+        <div>
+          <span class="inline-block text-xs font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-emeraldbrand/10 text-emeraldbrand mb-2">Student Practice Hub</span>
+          <h1 class="text-2xl sm:text-3xl font-extrabold text-navy-dark">Auto-Generated Tutorials &amp; Quizzes</h1>
+          <p class="text-sm text-slate-600 mt-1">Select a subject, topic, and number of questions for instant grading and review.</p>
+        </div>
+      </div>
+
+      <form id="quiz-setup-form" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div>
+          <label for="subject-select" class="block text-sm font-semibold text-navy-dark mb-1">Subject</label>
+          <select id="subject-select" class="w-full rounded-xl border-slate-300 border px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-navy"></select>
+        </div>
+
+        <div>
+          <label for="topic-select" class="block text-sm font-semibold text-navy-dark mb-1">Topic</label>
+          <select id="topic-select" class="w-full rounded-xl border-slate-300 border px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-navy"></select>
+        </div>
+
+        <div>
+          <label for="count-select" class="block text-sm font-semibold text-navy-dark mb-1">Number of Questions</label>
+          <select id="count-select" class="w-full rounded-xl border-slate-300 border px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-navy">
+            <option value="5">5 Questions</option>
+            <option value="10" selected>10 Questions</option>
+            <option value="15">15 Questions</option>
+            <option value="20">20 Questions</option>
+          </select>
+        </div>
+
+        <div class="sm:col-span-3 flex flex-wrap gap-3 pt-2">
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-emeraldbrand text-white font-semibold hover:bg-emeraldbrand-light transition">
+            Generate &amp; Start Quiz
+          </button>
+          <button type="button" id="reset-btn" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-medium hover:bg-slate-100 transition">
+            Reset
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Tutorial Summary -->
+    <section id="tutorial-card" class="bg-skyaccent-pale border border-skyaccent rounded-2xl p-5">
+      <div class="flex items-center justify-between gap-2 mb-2">
+        <h2 id="tutorial-title" class="font-bold text-navy-dark text-lg">Topic Notes</h2>
+        <span id="tutorial-badge" class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-navy text-white">SS1 / General</span>
+      </div>
+      <p id="tutorial-notes" class="text-sm text-slate-700 leading-relaxed"></p>
+    </section>
+
+    <!-- Active Quiz -->
+    <section id="quiz-section" class="hidden bg-white rounded-2xl shadow-sm border border-slate-200 p-6 space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+        <div>
+          <p id="quiz-meta" class="text-xs font-semibold uppercase tracking-wide text-emeraldbrand"></p>
+          <h2 id="quiz-heading" class="text-xl font-bold text-navy-dark">Practice Session</h2>
+        </div>
+        <div class="text-sm font-semibold text-slate-600" id="answered-counter">0 answered</div>
+      </div>
+
+      <div id="questions-container" class="space-y-5"></div>
+
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+        <p id="validation-msg" class="text-sm text-red-700 font-medium"></p>
+        <button type="button" id="submit-quiz-btn" class="px-6 py-3 rounded-xl bg-navy text-white font-semibold hover:bg-navy-light transition">
+          Submit &amp; Check Score
+        </button>
+      </div>
+    </section>
+
+    <!-- Score & Review -->
+    <section id="result-section" class="hidden bg-white rounded-2xl shadow-sm border border-slate-200 p-6 space-y-6">
+      <div class="rounded-2xl bg-navy-dark text-white p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <p class="text-xs uppercase tracking-wider text-goldbrand-light font-semibold">Instant Result</p>
+          <h2 id="score-headline" class="text-3xl font-extrabold mt-1">0 / 0</h2>
+          <p id="score-remark" class="text-sm text-skyaccent-soft mt-1"></p>
+        </div>
+        <button type="button" id="retake-btn" class="px-5 py-2.5 rounded-xl bg-goldbrand text-navy-dark font-bold hover:bg-goldbrand-light transition self-start sm:self-center">
+          Generate Another Set
+        </button>
+      </div>
+      <div id="review-container" class="space-y-4"></div>
+    </section>
+  </main>
+
+  <footer class="bg-navy-dark text-skyaccent-soft text-xs py-5 px-4 text-center">
+    Daar-ul-Hikmah Group of Schools, Ileogbo &bull; daarulhikmahschool@gmail.com &bull; 08165634210, 09137132314, 08135303381
+  </footer>
+
+  <script>
+    const QUESTION_BANK = {
+      "Physics": {
+        "Motion & Speed": {
+          badge: "SS1 Physics",
+          notes: "Speed is distance divided by time (v = d/t). Velocity includes direction. Uniform acceleration means velocity changes at a constant rate.",
+          items: [
+            { q: "A car travels 120 km in 2 hours. What is its average speed?", opts: ["60 km/h", "240 km/h", "0.017 km/h", "122 km/h"], ans: 0, exp: "Average speed = 120 / 2 = 60 km/h." },
+            { q: "Which quantity is a vector?", opts: ["Displacement", "Speed", "Distance", "Mass"], ans: 0, exp: "Displacement has both magnitude and direction." },
+            { q: "What is the SI unit of acceleration?", opts: ["m/s²", "m/s", "N/m", "kg·m/s"], ans: 0, exp: "Acceleration is change in velocity per second (m/s²)." }
+          ],
+          generate(n) {
+            const out = [];
+            for (let i = 0; i < n; i++) {
+              const t = 2 + ((i * 3) % 4);
+              const v = 40 + ((i * 15) % 60);
+              const d = v * t;
+              out.push({
+                q: `A cyclist covers ${d} m in ${t} s at steady speed. Find the speed.`,
+                opts: [`${v} m/s`, `${d * t} m/s`, `${v + 10} m/s`, `${Math.max(5, v - 10)} m/s`],
+                ans: 0,
+                exp: `Speed = Distance / Time = ${d} / ${t} = ${v} m/s.`
+              });
+            }
+            return out;
+          }
+        },
+        "Forces & Newton's Laws": {
+          badge: "SS1 Physics",
+          notes: "Resultant force F = ma (in Newtons). Inertia is a body's resistance to changes in its state of motion.",
+          items: [
+            { q: "What is the weight of a 5 kg mass on Earth (g ≈ 10 m/s²)?", opts: ["50 N", "0.5 N", "5 kg", "15 N"], ans: 0, exp: "Weight W = m × g = 5 × 10 = 50 N." },
+            { q: "Newton's first law is also known as the law of:", opts: ["Inertia", "Momentum", "Gravitation", "Cooling"], ans: 0, exp: "An object stays at rest or uniform motion unless acted on by a net force." }
+          ]
+        }
+      },
+      "Yoruba": {
+        "Ìṣe Àṣà & Ìkíni": {
+          badge: "SS1 / JSS Yoruba",
+          notes: "Ìkíni ṣe pàtàkì nínú àṣà Yorùbá. A máa ń kí ènìyàn ní ìbámu pẹ̀lú àkókò, ipò, tàbí iṣẹ́ rẹ̀.",
+          items: [
+            { q: "Kí ni ìkíni tí ó tọ́ fún àgbẹ̀ ní oko?", opts: ["Àárọ̀ o / E kú iṣẹ́ oko", "E kú àlejò", "E kú ìrọ̀lẹ́", "Àṣeyọrí o"], ans: 0, exp: "A máa ń kí àgbẹ̀ pé 'E kú iṣẹ́ oko'." },
+            { q: "Àṣà ìgbéyàwó ní ilẹ̀ Yorùbá bẹ̀rẹ̀ pẹ̀lú:", opts: ["Ìfọ̀rọ̀wérọ̀ àti ìwádìí", "Ìgbéyàwó kòòtù", "Ìdájọ́ ilé-ẹjọ́", "Ìrìn-àjò òkè-òkun"], ans: 0, exp: "Ìwádìí ìdílé àti ìfọ̀rọ̀wérọ̀ ni ìgbésẹ̀ àkọ́kọ́." }
+          ]
+        }
+      },
+      "Mathematics": {
+        "Linear Equations & Ratios": {
+          badge: "JSS / SS1 Maths",
+          notes: "Solve linear equations by isolating the variable using inverse operations. Keep units consistent when simplifying ratios.",
+          items: [
+            { q: "Solve for x: 2x + 6 = 18", opts: ["6", "12", "3", "9"], ans: 0, exp: "2x = 12, so x = 6." },
+            { q: "Simplify the ratio 18 : 24", opts: ["3 : 4", "2 : 3", "6 : 8", "9 : 10"], ans: 0, exp: "Divide both terms by their GCD, 6." }
+          ],
+          generate(n) {
+            const out = [];
+            for (let i = 0; i < n; i++) {
+              const x = 3 + ((i * 2) % 9);
+              const a = 2 + (i % 3);
+              const b = 4 + (i % 5);
+              const total = a * x + b;
+              out.push({
+                q: `Solve for x: ${a}x + ${b} = ${total}`,
+                opts: [`${x}`, `${x + 1}`, `${Math.max(1, x - 1)}`, `${total - b}`],
+                ans: 0,
+                exp: `${a}x = ${total - b}, so x = ${x}.`
+              });
+            }
+            return out;
+          }
+        }
+      },
+      "Islamic Studies": {
+        "Tawḥīd & Pillars of Islam": {
+          badge: "School-Based",
+          notes: "Tawḥīd affirms the oneness of Allah in Lordship, worship, and names/attributes. The five pillars anchor Muslim practice.",
+          items: [
+            { q: "How many pillars of Islam are there?", opts: ["5", "6", "4", "3"], ans: 0, exp: "Shahādah, Ṣalāh, Zakāh, Ṣawm, and Ḥajj." },
+            { q: "Which pillar involves giving a prescribed share to eligible recipients?", opts: ["Zakāh", "Ṣawm", "Shahādah", "Wudū'"], ans: 0, exp: "Zakāh is obligatory charity." }
+          ]
+        }
+      }
+    };
+
+    const subjectSelect = document.getElementById("subject-select");
+    const topicSelect = document.getElementById("topic-select");
+    const countSelect = document.getElementById("count-select");
+    const tutorialTitle = document.getElementById("tutorial-title");
+    const tutorialBadge = document.getElementById("tutorial-badge");
+    const tutorialNotes = document.getElementById("tutorial-notes");
+    const quizSection = document.getElementById("quiz-section");
+    const questionsContainer = document.getElementById("questions-container");
+    const resultSection = document.getElementById("result-section");
+    const reviewContainer = document.getElementById("review-container");
+    const validationMsg = document.getElementById("validation-msg");
+    const answeredCounter = document.getElementById("answered-counter");
+
+    let activeQuestions = [];
+
+    function shuffle(arr) {
+      const copy = arr.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function populateSubjects() {
+      const subjects = Object.keys(QUESTION_BANK);
+      subjectSelect.innerHTML = subjects.map(s => `<option value="${s}">${s}</option>`).join("");
+      populateTopics();
+    }
+
+    function populateTopics() {
+      const topics = Object.keys(QUESTION_BANK[subjectSelect.value] || {});
+      topicSelect.innerHTML = topics.map(t => `<option value="${t}">${t}</option>`).join("");
+      updateTutorialBox();
+    }
+
+    function updateTutorialBox() {
+      const topicObj = QUESTION_BANK[subjectSelect.value]?.[topicSelect.value];
+      if (!topicObj) return;
+      tutorialTitle.textContent = `${subjectSelect.value} — ${topicSelect.value}`;
+      tutorialBadge.textContent = topicObj.badge || "Practice";
+      tutorialNotes.textContent = topicObj.notes || "";
+    }
+
+    function buildQuestionSet(subject, topic, count) {
+      const topicObj = QUESTION_BANK[subject][topic];
+      const pool = [...(topicObj.items || [])];
+      if (typeof topicObj.generate === "function") {
+        pool.push(...topicObj.generate(count));
+      }
+      const picked = shuffle(pool).slice(0, Math.min(count, pool.length));
+      return picked.map((item, idx) => {
+        const indexedOpts = item.opts.map((text, i) => ({ text, isCorrect: i === item.ans }));
+        const shuffledOpts = shuffle(indexedOpts);
+        return {
+          id: idx,
+          q: item.q,
+          opts: shuffledOpts.map(o => o.text),
+          ans: shuffledOpts.findIndex(o => o.isCorrect),
+          exp: item.exp
+        };
+      });
+    }
+
+    function renderQuiz() {
+      const subject = subjectSelect.value;
+      const topic = topicSelect.value;
+      const count = parseInt(countSelect.value, 10);
+      activeQuestions = buildQuestionSet(subject, topic, count);
+
+      document.getElementById("quiz-meta").textContent = `${subject} • ${topic}`;
+      document.getElementById("quiz-heading").textContent = `${activeQuestions.length} Auto-Generated Questions`;
+      validationMsg.textContent = "";
+      resultSection.classList.add("hidden");
+      quizSection.classList.remove("hidden");
+
+      questionsContainer.innerHTML = activeQuestions.map((item, idx) => `
+        <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/60">
+          <p class="font-semibold text-navy-dark mb-3">${idx + 1}. ${item.q}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${item.opts.map((opt, oIdx) => `
+              <label class="flex items-center gap-2.5 p-3 rounded-lg border border-slate-200 bg-white cursor-pointer hover:border-navy transition">
+                <input type="radio" name="q_${idx}" value="${oIdx}" class="text-navy focus:ring-navy" />
+                <span class="text-sm text-slate-800">${opt}</span>
+              </label>
+            `).join("")}
+          </div>
+        </div>
+      `).join("");
+
+      updateAnsweredCount();
+      quizSection.scrollIntoView({ behavior: "smooth" });
+    }
+
+    function updateAnsweredCount() {
+      const answered = activeQuestions.filter((_, idx) =>
+        document.querySelector(`input[name="q_${idx}"]:checked`)
+      ).length;
+      answeredCounter.textContent = `${answered} / ${activeQuestions.length} answered`;
+    }
+
+    function gradeQuiz() {
+      let score = 0;
+      const reviews = [];
+
+      for (let i = 0; i < activeQuestions.length; i++) {
+        const chosen = document.querySelector(`input[name="q_${i}"]:checked`);
+        if (!chosen) {
+          validationMsg.textContent = "Please answer every question before submitting.";
+          return;
+        }
+        const userAns = parseInt(chosen.value, 10);
+        const item = activeQuestions[i];
+        const correct = userAns === item.ans;
+        if (correct) score++;
+        reviews.push({ ...item, userAns, correct });
+      }
+
+      validationMsg.textContent = "";
+      const pct = Math.round((score / activeQuestions.length) * 100);
+      document.getElementById("score-headline").textContent = `${score} / ${activeQuestions.length} (${pct}%)`;
+      document.getElementById("score-remark").textContent =
+        pct >= 80 ? "Excellent mastery — Ma sha Allah!" :
+        pct >= 50 ? "Good effort — review the notes below to improve." :
+        "Keep practising — revise the tutorial summary and try again.";
+
+      reviewContainer.innerHTML = reviews.map((r, idx) => `
+        <div class="rounded-xl border p-4 ${r.correct ? "border-emerald-300 bg-emerald-50/50" : "border-red-200 bg-red-50/50"}">
+          <p class="font-semibold text-slate-900">${idx + 1}. ${r.q}</p>
+          <p class="text-sm mt-1">Your answer: <span class="font-semibold">${r.opts[r.userAns]}</span> ${r.correct ? "✓" : "✗"}</p>
+          ${!r.correct ? `<p class="text-sm text-emeraldbrand font-semibold">Correct answer: ${r.opts[r.ans]}</p>` : ""}
+          <p class="text-xs text-slate-600 mt-1.5">${r.exp}</p>
+        </div>
+      `).join("");
+
+      resultSection.classList.remove("hidden");
+      resultSection.scrollIntoView({ behavior: "smooth" });
+    }
+
+    subjectSelect.addEventListener("change", populateTopics);
+    topicSelect.addEventListener("change", updateTutorialBox);
+    questionsContainer.addEventListener("change", updateAnsweredCount);
+
+    document.getElementById("quiz-setup-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      renderQuiz();
+    });
+    document.getElementById("submit-quiz-btn").addEventListener("click", gradeQuiz);
+    document.getElementById("retake-btn").addEventListener("click", renderQuiz);
+    document.getElementById("reset-btn").addEventListener("click", () => {
+      quizSection.classList.add("hidden");
+      resultSection.classList.add("hidden");
+      validationMsg.textContent = "";
+      populateSubjects();
+    });
+
+    populateSubjects();
+  </script>
+</body>
+</html>
