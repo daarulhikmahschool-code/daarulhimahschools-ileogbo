@@ -200,6 +200,7 @@ window.QUESTION_BANK["English Studies (SS1 - First Term)"] = {
       { q: "What does the masculine gender refer to?", opts: ["Male beings (people or animals)", "Female beings", "Either male or female", "Non-living objects"], ans: 0, exp: "W2E masculine." },
       { q: "Which group contains masculine gender nouns?", opts: ["Man, boy, uncle, king, bull, stallion", "Woman, aunt, queen, mare, vixen", "Teacher, child, student, parent", "Table, pen, stone, honesty"], ans: 0, exp: "W2E masculine." }
     ]
+  }
   },
   "English Studies (SS1 - Second Term)": {
         "Countable and Uncountable Nouns": {
