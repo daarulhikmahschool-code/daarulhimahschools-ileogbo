@@ -201,4 +201,4 @@ window.QUESTION_BANK["English Studies (SS1 - First Term)"] = {
       { q: "Which group contains masculine gender nouns?", opts: ["Man, boy, uncle, king, bull, stallion", "Woman, aunt, queen, mare, vixen", "Teacher, child, student, parent", "Table, pen, stone, honesty"], ans: 0, exp: "W2E masculine." }
     ]
   }
- };
+};
