@@ -1,4 +1,7 @@
-"English Studies (SS1 - First Term)": {
+window.QUESTION_BANK = window.QUESTION_BANK || {};
+
+window.QUESTION_BANK["English Studies (SS1 - First Term)"] = {
+
         "Oral Composition Skills I (Narrative)": {
           badge: "SS1 English Studies • Term 1",
           notes: "Meaning of oral & narrative composition; 5 narrative features; past tense, connectors & direct speech.",
