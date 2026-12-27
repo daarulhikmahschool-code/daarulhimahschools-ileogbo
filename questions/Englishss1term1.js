@@ -1,6 +1,6 @@
 window.QUESTION_BANK = window.QUESTION_BANK || {};
 
-window.QUESTION_BANK["English Studies (SS1 - First Term)"] = {
+window.QUESTION_BANK["English Studies (SS1 - 1st Term)"] = {
   "Oral Composition Skills I (Narrative)": {
     badge: "SS1 English Studies • Term 1",
     notes: "Meaning of oral & narrative composition; 5 narrative features; past tense, connectors & direct speech.",
@@ -203,7 +203,7 @@ window.QUESTION_BANK["English Studies (SS1 - First Term)"] = {
   }
 },
 
-  window.QUESTION_BANK["English Studies (SS2 - First Term)"] = {
+  window.QUESTION_BANK["English Studies (SS1 - 2nd Term)"] = {
         "Countable and Uncountable Nouns": {
           badge: "SS1 English • Term 2",
           notes: "Count vs mass nouns, determiners, quantifiers (many/few vs much/little), partitives (a piece of advice), pluralia tantum (trousers, scissors), singular-looking subjects (news, mathematics).",
