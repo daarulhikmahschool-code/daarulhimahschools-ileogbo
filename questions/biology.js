@@ -1502,5 +1502,5 @@ window.QUESTION_BANK["Biology (SS2 - 1st Term)"] = {
             { q: "Across SS1 Biology, which unifying concept links cells, transport, respiration, excretion, and ecology?", opts: ["Energy transfer and homeostasis maintaining living systems across organizational levels", "Complete independence of organs", "Absence of chemical reactions in plants", "Static environments"], ans: 0, exp: "A strong closing synthesis for term-end review." }
           ]
         }
-      },
+      };
 
