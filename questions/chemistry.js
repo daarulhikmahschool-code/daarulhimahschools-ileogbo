@@ -266,7 +266,7 @@ window.QUESTION_BANK["Chemistry (SS1 - 1st Term)"] ={
             { q: "Which summary best captures Modern Atomic Theory's relationship to Dalton's original theory?", opts: ["Refines and modifies Dalton's postulates using sub-atomic, isotopic, and nuclear evidence while keeping core conservation principles", "Completely discards the concept of atoms", "Reverts to four Aristotle elements", "Applies only to liquids"], ans: 0, exp: "Science progresses by testing and updating models." }
           ]
         }
-      };
+      },
       window.QUESTION_BANK["Chemistry (SS1 - 2nd Term)"] ={
         "Electronic Configuration (Arrangement of Electrons in an Atom)": {
           badge: "SS1 Chemistry • Term 2",
@@ -560,7 +560,7 @@ window.QUESTION_BANK["Chemistry (SS1 - 1st Term)"] ={
             { q: "If 12 g of carbon (C = 12) reacts completely, how many moles of carbon reacted?", opts: ["1 mol", "12 mol", "0.5 mol", "2 mol"], ans: 0, exp: "n = 12 / 12 = 1 mol." }
           ]
         }
-      };
+      },
       window.QUESTION_BANK["Chemistry (SS1 - 3rd Term)"] ={
         "Chemical Bonding (Ionic Bonds)": {
           badge: "SS1 Chemistry • Term 3",
@@ -854,7 +854,7 @@ window.QUESTION_BANK["Chemistry (SS1 - 1st Term)"] ={
             { q: "What is the primary use of KNO3 listed in your notes?", opts: ["Fertiliser", "Refrigerant", "Lubricant grease", "Glass cutter"], ans: 0, exp: "Supplies potassium and nitrogen nutrients." }
           ]
         }
-      };
+      },
       window.QUESTION_BANK["Chemistry (SS2 - 1st Term)"] ={
         "Carbon and Its Compounds (Diamond and Graphite)": {
           badge: "SS2 Chemistry • Term 1",
@@ -1069,7 +1069,7 @@ window.QUESTION_BANK["Chemistry (SS1 - 1st Term)"] ={
             { q: "Which secondary-cell advantage appears in your Lesson 8 comparison table?", opts: ["Chemical reactions are reversible during recharging and supply steady current longer", "Single-use only with no recharging", "Severe polarization on first use", "Cannot power motor vehicles"], ans: 0, exp: "Summarizes secondary vs. primary cell differences." }
           ]
         }
-      };
+      },
       window.QUESTION_BANK["Chemistry (SS2 - 2nd Term)"] ={
         "Types of Chemical Reactions & Catalytic Reactions": {
           badge: "SS2 Chemistry • Term 2",
@@ -1309,7 +1309,7 @@ window.QUESTION_BANK["Chemistry (SS1 - 1st Term)"] ={
             { q: "How do solubility curves help pharmacists?", opts: ["They determine the exact amount of solid drugs that will dissolve in a given volume of solvent", "They measure electrical conductivity of metals", "They balance redox equations", "They calculate electrode potentials"], ans: 0, exp: "Listed under importance/uses of solubility curves." }
           ]
         }
-      };
+      },
       window.QUESTION_BANK["Chemistry (SS2 - 3rd Term)"] ={
         "Air and Air Pollution": {
           badge: "SS2 Chemistry • Term 3",
@@ -1578,7 +1578,7 @@ window.QUESTION_BANK["Chemistry (SS1 - 1st Term)"] ={
             { q: "Why is concentrated H2SO4 described as hygroscopic?", opts: ["It absorbs water vapour from the surroundings, becoming more dilute", "It conducts electricity as a dry solid", "It releases oxygen on cooling", "It is insoluble in water"], ans: 0, exp: "Requires tight storage." }
           ]
         }
-      };
+      },
       window.QUESTION_BANK["Chemistry (SS3 - 1st Term)"] ={
   "Organic Chemistry (1) — Introduction to Organic Chemistry": {
     badge: "SS3 Chemistry • Term 1",
@@ -1814,7 +1814,7 @@ window.QUESTION_BANK["Chemistry (SS1 - 1st Term)"] ={
       { q: "Which strategy helps reduce plastic pollution in schools and communities?", opts: ["Reduce, reuse, recycle, and switch to reusable alternatives", "Burning all plastics in open yards", "Dumping sachets in drainage channels", "Ignoring waste sorting"], ans: 0, exp: "Source reduction and recycling keep plastics out of waterways and prevent toxic fumes." }
     ]
   }
-  };
+  },
     window.QUESTION_BANK["Chemistry (SS3 - 2nd Term)"] ={
   "Metals, Activity Series & Sodium Compounds": {
     badge: "SS3 Chemistry • Term 2",
@@ -1945,5 +1945,5 @@ window.QUESTION_BANK["Chemistry (SS1 - 1st Term)"] ={
       { q: "The small difference between the sum of individual nucleon masses and the actual nuclear mass is:", opts: ["Mass defect", "Atomic weight", "Electron affinity", "Valency"], ans: 0, exp: "Mass defect corresponds to nuclear binding energy via E = Δmc²." },
       { q: "Which safety practice minimizes radiation exposure in laboratories and hospitals?", opts: ["Limiting time, maximizing distance, and using appropriate shielding", "Storing sources in open beakers", "Removing film badges", "Working without tongs"], ans: 0, exp: "Time, distance, and shielding are the three pillars of radiological protection." }
     ]
-  };
-},
+  }
+};
