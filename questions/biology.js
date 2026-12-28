@@ -644,7 +644,7 @@ window.QUESTION_BANK["Biology (SS2 - 2nd Term)"] = {
           ]
         }
       },
-      window.QUESTION_BANK["Biology (SS3 - 1st Term)"] = {{
+      window.QUESTION_BANK["Biology (SS3 - 1st Term)"] = {
         "Regulation of the Internal Environment (Homeostasis)": {
           badge: "SS3 Biology • Term 1",
           notes: "Homeostasis is the maintenance of a relatively constant internal environment (temperature, blood glucose, water/salt balance, pH) via negative feedback loops. The kidney regulates water and ions via ultrafiltration (Bowman's capsule), selective reabsorption (PCT/loop of Henle), and osmoregulation (ADH). The liver regulates blood glucose (insulin/glucagon), deaminates excess amino acids into urea, detoxifies toxins, and stores heat/vitamins. The skin aids thermoregulation via sweating, vasodilation, and vasoconstriction.",
