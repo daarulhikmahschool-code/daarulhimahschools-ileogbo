@@ -216,7 +216,7 @@ window.QUESTION_BANK["Biology (SS2 - 1st Term)"] = {
         }
       },
     
-"Biology (SS2 - Second Term)": {
+window.QUESTION_BANK["Biology (SS2 - 2nd Term)"] = {
         "Ecological Management: Biological Associations, Tolerance & Adaptation": {
           badge: "SS2 Biology • Term 2",
           notes: "Biological associations include symbiosis (mutualism and commensalism), parasitism (ectoparasites and endoparasites), predation, and competition (intra-specific and inter-specific). Tolerance range is the span between minimum and maximum abiotic limits an organism can survive; geographic range is where a species lives within those limits. Organisms adapt structurally, physiologically, and behaviourally to aquatic, terrestrial, and arboreal habitats (hydrophytes, mesophytes, xerophytes).",
@@ -430,7 +430,7 @@ window.QUESTION_BANK["Biology (SS2 - 1st Term)"] = {
           ]
         }
       },
-      "Biology (SS2 - Third Term)": {
+      window.QUESTION_BANK["Biology (SS2 - 3rd Term)"] = {
         "Nervous Coordination: CNS, PNS, Neurones & Reflex Action": {
           badge: "SS2 Biology • Term 3",
           notes: "Coordination in mammals involves the nervous system (fast, electrical/chemical impulses) and endocrine system (slower, hormones in blood). The CNS comprises the brain (cerebrum, olfactory lobes, thalamus, hypothalamus, midbrain, cerebellum, medulla oblongata) and spinal cord, protected by meninges and cerebrospinal fluid. The PNS has 12 pairs of cranial and 31 pairs of spinal nerves (somatic and autonomic: sympathetic & parasympathetic). Neurones (sensory, motor, relay) transmit impulses across synapses using neurotransmitters.",
@@ -644,7 +644,7 @@ window.QUESTION_BANK["Biology (SS2 - 1st Term)"] = {
           ]
         }
       },
-      "Biology (SS3 - First Term)": {
+      window.QUESTION_BANK["Biology (SS3 - 1st Term)"] = {{
         "Regulation of the Internal Environment (Homeostasis)": {
           badge: "SS3 Biology • Term 1",
           notes: "Homeostasis is the maintenance of a relatively constant internal environment (temperature, blood glucose, water/salt balance, pH) via negative feedback loops. The kidney regulates water and ions via ultrafiltration (Bowman's capsule), selective reabsorption (PCT/loop of Henle), and osmoregulation (ADH). The liver regulates blood glucose (insulin/glucagon), deaminates excess amino acids into urea, detoxifies toxins, and stores heat/vitamins. The skin aids thermoregulation via sweating, vasodilation, and vasoconstriction.",
@@ -860,7 +860,7 @@ window.QUESTION_BANK["Biology (SS2 - 1st Term)"] = {
           ]
         }
       },
-        "Biology (SS3 - Second Term)": {
+        window.QUESTION_BANK["Biology (SS2 - 2nd Term)"] = {
         "Adaptation for Survival (Structural, Behavioural & Physiological)": {
           badge: "SS3 Biology • Term 2",
           notes: "Adaptation is any heritable structural, behavioural, or physiological trait that improves survival and reproduction in a given habitat. Structural adaptations include camouflage, mimicry, streamlined bodies, and xerophytic leaves; physiological adaptations include venom, antifreeze solutes, and concentrated urine; behavioural adaptations include aestivation, hibernation, migration, and basking.",
@@ -1074,7 +1074,7 @@ window.QUESTION_BANK["Biology (SS2 - 1st Term)"] = {
           ]
         }
       },
-        "Biology (SS1 - First Term)": {
+        window.QUESTION_BANK["Biology (SS1 - 1st Term)"] = {
         "Characteristics of Living Things & Classification": {
           badge: "SS1 Biology • Term 1",
           notes: "Living organisms share core characteristics (MR NIGER D / MR GREN): movement, respiration, nutrition, irritability/sensitivity, growth, excretion, reproduction, and adaptation. Binomial nomenclature (Linnaeus) gives each species a two-part Latinized name (Genus species), organized hierarchically from Kingdom down to Species.",
@@ -1289,7 +1289,7 @@ window.QUESTION_BANK["Biology (SS2 - 1st Term)"] = {
         }
       },
 
-        "Biology (SS1 - Second Term)": {
+       window.QUESTION_BANK["Biology (SS2 - 2nd Term)"] = {
         "Excretory Systems & Mechanisms": {
           badge: "SS1 Biology • Term 2",
           notes: "Excretion removes toxic metabolic wastes (CO2, urea, uric acid, ammonia, excess salts/water) to maintain homeostasis. Excretory organs vary across organisms: contractile vacuoles/diffusion in unicellular protists, flame cells in flatworms, Malpighian tubules in insects, kidneys in vertebrates, and stomata/lenticels in plants.",
