@@ -1084,5 +1084,5 @@ window.QUESTION_BANK["Commerce (SS1 - 1st Term)"] = {
             { q: "How does indigenization promote 'skill and technology transfer'?", opts: ["By encouraging training of local managers and technicians alongside operations", "By closing universities", "By banning manuals", "By importing only finished goods"], ans: 0, exp: "Long-term human-capital gain." },
             { q: "Which statement is true about Nationalization vs. Privatization?", opts: ["Nationalization moves assets into state ownership; Privatization moves them into private ownership", "Both move assets to private firms", "Neither changes ownership", "Both require foreign takeover"], ans: 0, exp: "Opposite directions of ownership transfer." }
           ]
-        };
-      },
+        }
+      };
