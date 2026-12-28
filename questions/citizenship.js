@@ -1,6 +1,6 @@
 window.QUESTION_BANK = window.QUESTION_BANK || {};
 
-window.QUESTION_BANK["Biology (SS1 - 1st Term)"] = {
+window.QUESTION_BANK["Citizenship (SS1 - 1st Term)"] = {
   "Meaning of Civic Education and Citizenship": {
     badge: "SS1 Citizenship & Heritage Studies • Term 1",
     notes: "Civic Education is the study of the rights and duties of citizens and how government works. Citizenship is the legal status of belonging to a particular country, acquired in Nigeria by Birth (Jus Soli), Descent (Jus Sanguinis), Naturalization (typically 15 years continuous residence plus Oath of Allegiance), or Registration.",
@@ -236,7 +236,7 @@ window.QUESTION_BANK["Biology (SS1 - 1st Term)"] = {
     ]
   }
 },
-      "Citizenship and Heritage Studies (SS1 - Second Term)": {
+      window.QUESTION_BANK["Citizenship (SS1 - 2nd Term)"] = {
   "Constitutionalism and the Rule of Law": {
     badge: "SS1 Citizenship & Heritage Studies • Term 2",
     notes: "Constitutionalism requires that government authority be defined, limited, and checked by a constitution so officials cannot act arbitrarily. Together with the Rule of Law, it protects minority rights, ensures due process, and supports peaceful transfers of power.",
@@ -394,7 +394,7 @@ window.QUESTION_BANK["Biology (SS1 - 1st Term)"] = {
     ]
   }
 },
-      "Citizenship and Heritage Studies (SS1 - Third Term)": {
+     window.QUESTION_BANK["Citizenship (SS1 - 3rd Term)"] = {
 "Global Citizenship": {
           badge: "SS1 Citizenship & Heritage • Term 3",
           notes: "Global Citizenship recognizes that one's identity transcends geography and political borders as part of a world community. Global rights are rooted in the UDHR (life & liberty, freedom of expression, equality, clean environment); global responsibilities include environmental stewardship, social justice, cultural sensitivity, and information literacy. Globalization is driven by technology, trade, and transportation, with both positive (goods, medicine, exchange) and negative (cultural imperialism, pollution, economic gaps) impacts.",
@@ -608,7 +608,7 @@ window.QUESTION_BANK["Biology (SS1 - 1st Term)"] = {
           ]
         }
         },
- "Citizenship and Heritage Studies (SS2 - First Term)": {
+window.QUESTION_BANK["Citizenship (SS2 - 1st Term)"] = {
       "The Nigerian Constitution — Origin, Structure, and Features": {
           badge: "SS2 Citizenship & Heritage • Term 1",
           notes: "A constitution is the supreme body of legal principles, rules, and precedents governing a nation. Pre-independence constitutions: Clifford (1922, elective principle), Richards (1946, regional houses), Macpherson (1951, central/executive councils), Lyttelton (1954, full federalism & Premier). Post-independence: Independence (1960, Queen as ceremonial head), Republican (1963, ceremonial President & Supreme Court), 1979 (Executive Presidential system), 1999 (as amended, ushered in Fourth Republic on May 29, 1999). Structure of 1999 Constitution: Preamble, 8 Chapters, 7 Schedules. Key features: supremacy (Sec. 1(1)), written & rigid, federal, presidential, separation of powers, fundamental human rights (Ch. IV).",
@@ -824,7 +824,7 @@ window.QUESTION_BANK["Biology (SS1 - 1st Term)"] = {
         }
         },
    
-       "Citizenship and Heritage Studies (SS2 - Second Term)": {
+      window.QUESTION_BANK["Citizenship (SS2 - 2nd Term)"] = {
 "Governance & Citizenship": {
           badge: "SS2 Citizenship & Heritage • Term 2",
           notes: "Government is the formal machinery/people running the state; Governance is the broader process involving State, Market, and Civil Society. Citizenship is both legal status and active practice. Principles of good governance: Participation, Rule of Law (no one above the law), Transparency (e.g., FOI Act), Accountability (vertical & horizontal), Responsiveness, and Equity/Inclusiveness. Systems: Monarchy (absolute vs. constitutional), Oligarchy, Theocracy, Democracy (direct vs. representative).",
@@ -1040,7 +1040,7 @@ window.QUESTION_BANK["Biology (SS1 - 1st Term)"] = {
         },
 
          
-         "Citizenship and Heritage Studies (SS2 - Third Term)": {
+         window.QUESTION_BANK["Citizenship (SS2 - 3rd Term)"] = {
 "Democratic Institutions in Nigeria": {
           badge: "SS2 Citizenship & Heritage • Term 3",
           notes: "Democratic pillars in the 1999 Constitution: INEC (Section 153 electoral umpire—CVR, party registration/monitoring, elections, logistics, collation/declaration, voter education; challenges: funding, appointments, logistics), Political Parties (interest aggregation, recruitment, mobilization, forming government or opposition), Judiciary (arbiter of election petitions, guardian of Constitution, rule of law, minority rights).",
@@ -1256,4 +1256,4 @@ window.QUESTION_BANK["Biology (SS1 - 1st Term)"] = {
             { q: "What mindset captures environmental citizenship?", opts: ["Stewardship—protecting shared ecosystems today so future generations can thrive", "Short-term extraction regardless of cost", "Blaming weather alone", "Ignoring local rules"], ans: 0, exp: "Turns awareness into daily habits." }
           ]
         }
-        },
+        };
