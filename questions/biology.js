@@ -697,9 +697,8 @@ window.QUESTION_BANK["Biology (SS2 - 2nd Term)"] = {
             { q: "Which law states that a single nerve fibre either fires a full action potential or does not fire at all once threshold is reached?", opts: ["All-or-none law", "Law of segregation", "Hess's law", "Hardy-Weinberg law"], ans: 0, exp: "Stimulus intensity is coded by frequency of impulses and number of neurons recruited." },
             { q: "Which protective membranes surround the brain and spinal cord?", opts: ["Meninges (dura mater, arachnoid, pia mater)", "Pleura", "Pericardium", "Periosteum"], ans: 0, exp: "Cerebrospinal fluid in the subarachnoid space cushions the CNS." }
           ]
-        }
         },
-        "Biology (SS3 - First Term)": {
+       
         "Regulation of the Internal Environment (Homeostasis)": {
           badge: "SS3 Biology • Term 1",
           notes: "Homeostasis is the maintenance of a relatively constant internal environment (temperature, blood glucose, water/salt balance, pH) via negative feedback loops. The kidney regulates water and ions via ultrafiltration (Bowman's capsule), selective reabsorption (PCT/loop of Henle), and osmoregulation (ADH). The liver regulates blood glucose (insulin/glucagon), deaminates excess amino acids into urea, detoxifies toxins, and stores heat/vitamins. The skin aids thermoregulation via sweating, vasodilation, and vasoconstriction.",
