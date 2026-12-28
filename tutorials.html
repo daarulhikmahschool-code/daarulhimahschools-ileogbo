@@ -62,14 +62,46 @@
         </div>
       </div>
       <form id="quiz-setup-form" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <div>
-          <label for="subject-select" class="block text-sm font-semibold text-navy-dark mb-1">Subject</label>
-          <select id="subject-select" class="w-full rounded-xl border-slate-300 border px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-navy"></select>
+        <!-- Searchable Subject Field -->
+        <div class="relative" id="subject-combobox">
+          <label for="subject-search" class="block text-sm font-semibold text-navy-dark mb-1">Subject</label>
+          <div class="relative flex items-center">
+            <input
+              id="subject-search"
+              type="text"
+              autocomplete="off"
+              role="combobox"
+              aria-expanded="false"
+              aria-controls="subject-dropdown"
+              placeholder="Type to search subject..."
+              class="w-full rounded-xl border-slate-300 border pl-3.5 pr-16 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-navy"
+            />
+            <button
+              type="button"
+              id="subject-clear-btn"
+              aria-label="Clear subject search"
+              class="hidden absolute right-8 text-slate-400 hover:text-slate-700 px-1 text-base leading-none"
+            >&times;</button>
+            <button
+              type="button"
+              id="subject-toggle-btn"
+              aria-label="Toggle subject list"
+              class="absolute right-2.5 text-slate-500 hover:text-navy-dark px-1 text-xs"
+            >&#9662;</button>
+          </div>
+          <input type="hidden" id="subject-select" value="" />
+          <ul
+            id="subject-dropdown"
+            role="listbox"
+            class="hidden absolute z-30 mt-1 w-full max-h-60 overflow-y-auto rounded-xl border border-slate-200 bg-white shadow-lg py-1 text-sm"
+          ></ul>
         </div>
+
         <div>
           <label for="topic-select" class="block text-sm font-semibold text-navy-dark mb-1">Topic</label>
           <select id="topic-select" class="w-full rounded-xl border-slate-300 border px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-navy"></select>
         </div>
+
         <div>
           <label for="count-select" class="block text-sm font-semibold text-navy-dark mb-1">Number of Questions</label>
           <select id="count-select" class="w-full rounded-xl border-slate-300 border px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-navy">
@@ -79,6 +111,7 @@
             <option value="20">20 Questions</option>
           </select>
         </div>
+
         <div class="sm:col-span-3 flex flex-wrap gap-3 pt-2">
           <button type="submit" class="px-5 py-2.5 rounded-xl bg-emeraldbrand text-white font-semibold hover:bg-emeraldbrand-light transition">
             Generate &amp; Start Quiz
@@ -142,36 +175,33 @@
     window.QUESTION_BANK = window.QUESTION_BANK || {};
   </script>
 
-  <!-- Separate Question Bank Files (add/remove files here as you create them) -->
- <script src="./questions/Englishss1term1.js"></script>
- <script src="./questions/maths.js"></script>
- <script src="./questions/citizenship.js"></script>
- <script src="./questions/digital.js"></script>
- <script src="./questions/agric.js"></script>
- <script src="./questions/biology.js"></script>
-<script src="./questions/chemistry.js"></script>
- <script src="./questions/physics.js"></script>
- <script src="./questions/geography.js"></script>
- <script src="./questions/commerce.js"></script>
- <script src="./questions/econs.js"></script>
- <script src="./questions/accounting.js"></script>
- <script src="./questions/marketing.js"></script>
- <script src="./questions/literature.js"></script>
- <script src="./questions/government.js"></script>
- <script src="./questions/islamic.js"></script>
- <script src="./questions/yoruba.js"></script>
- <script src="./questions/arabic.js"></script>
- <script src="./questions/history.js"></script>
- 
-  <!-- <script src="./questions/Biology_ss3_1st_term.js"></script> -->
-  <!-- <script src="./questions/Accounting_ss1_1st_term.js"></script> -->
+  <!-- Separate Question Bank Files -->
+  <script src="./questions/Englishss1term1.js"></script>
+  <script src="./questions/maths.js"></script>
+  <script src="./questions/citizenship.js"></script>
+  <script src="./questions/digital.js"></script>
+  <script src="./questions/agric.js"></script>
+  <script src="./questions/biology.js"></script>
+  <script src="./questions/chemistry.js"></script>
+  <script src="./questions/physics.js"></script>
+  <script src="./questions/geography.js"></script>
+  <script src="./questions/commerce.js"></script>
+  <script src="./questions/econs.js"></script>
+  <script src="./questions/accounting.js"></script>
+  <script src="./questions/marketing.js"></script>
+  <script src="./questions/literature.js"></script>
+  <script src="./questions/government.js"></script>
+  <script src="./questions/islamic.js"></script>
+  <script src="./questions/yoruba.js"></script>
+  <script src="./questions/arabic.js"></script>
+  <script src="./questions/history.js"></script>
 
   <!-- Main Quiz Engine -->
   <script>
     const QUESTION_FILES = [
       "./questions/Englishss1term1.js",
       "./questions/maths.js",
-      "./questions/ctizenship.js",
+      "./questions/citizenship.js",
       "./questions/digital.js",
       "./questions/biology.js",
       "./questions/agric.js",
@@ -180,21 +210,22 @@
       "./questions/geography.js",
       "./questions/arabic.js",
       "./questions/econs.js",
-      "./questions/commerce.js",   
-       "./questions/accounting.js",
+      "./questions/commerce.js",
+      "./questions/accounting.js",
       "./questions/marketing.js",
       "./questions/literature.js",
       "./questions/government.js",
       "./questions/islamic.js",
       "./questions/yoruba.js",
       "./questions/history.js"
-      
-      // Add additional paths here if you also want dynamic-load fallback checks:
-      // "./questions/Biology_ss3_1st_term.js",
-      // "./questions/Accounting_ss1_1st_term.js"
     ];
 
     const bankStatus = document.getElementById('bank-status');
+    const subjectCombobox = document.getElementById('subject-combobox');
+    const subjectSearch = document.getElementById('subject-search');
+    const subjectClearBtn = document.getElementById('subject-clear-btn');
+    const subjectToggleBtn = document.getElementById('subject-toggle-btn');
+    const subjectDropdown = document.getElementById('subject-dropdown');
     const subjectSelect = document.getElementById('subject-select');
     const topicSelect = document.getElementById('topic-select');
     const countSelect = document.getElementById('count-select');
@@ -221,9 +252,31 @@
 
     let currentQuiz = [];
     let userAnswers = {};
+    let allSubjects = [];
+    let filteredSubjects = [];
+    let activeSubjectIndex = -1;
 
     function getQuestionBank() {
       return window.QUESTION_BANK || {};
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function highlightMatch(label, query) {
+      const safeLabel = escapeHtml(label);
+      const trimmed = query.trim();
+      if (!trimmed) return safeLabel;
+      const escapedQuery = trimmed.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return safeLabel.replace(
+        new RegExp(`(${escapedQuery})`, 'ig'),
+        '<mark class="bg-goldbrand-soft text-navy-dark font-bold px-0.5 rounded">$1</mark>'
+      );
     }
 
     function shuffleArray(arr) {
@@ -235,28 +288,95 @@
       return copy;
     }
 
+    function openSubjectDropdown() {
+      renderSubjectDropdown(subjectSearch.value);
+      subjectDropdown.classList.remove('hidden');
+      subjectSearch.setAttribute('aria-expanded', 'true');
+    }
+
+    function closeSubjectDropdown() {
+      subjectDropdown.classList.add('hidden');
+      subjectSearch.setAttribute('aria-expanded', 'false');
+      activeSubjectIndex = -1;
+    }
+
+    function renderSubjectDropdown(query = '') {
+      const q = query.trim().toLowerCase();
+      filteredSubjects = q
+        ? allSubjects.filter(s => s.toLowerCase().includes(q))
+        : [...allSubjects];
+
+      subjectClearBtn.classList.toggle('hidden', !query.length);
+      activeSubjectIndex = -1;
+
+      if (!filteredSubjects.length) {
+        subjectDropdown.innerHTML = `<li class="px-3.5 py-2 text-slate-500 italic">No matching subject for "${escapeHtml(query)}"</li>`;
+        return;
+      }
+
+      subjectDropdown.innerHTML = filteredSubjects.map((subject, idx) => {
+        const isSelected = subject === subjectSelect.value;
+        return `
+          <li
+            role="option"
+            data-index="${idx}"
+            aria-selected="${isSelected}"
+            class="subject-option px-3.5 py-2 cursor-pointer flex items-center justify-between hover:bg-skyaccent-pale ${isSelected ? 'bg-skyaccent-pale font-semibold text-navy-dark' : 'text-slate-800'}"
+          >
+            <span>${highlightMatch(subject, query)}</span>
+            ${isSelected ? '<span class="text-xs text-emeraldbrand font-bold">Selected</span>' : ''}
+          </li>
+        `;
+      }).join('');
+
+      subjectDropdown.querySelectorAll('.subject-option').forEach(li => {
+        li.addEventListener('mousedown', e => {
+          e.preventDefault();
+          const idx = parseInt(li.dataset.index, 10);
+          selectSubject(filteredSubjects[idx]);
+          closeSubjectDropdown();
+        });
+      });
+    }
+
+    function updateActiveHighlight() {
+      const options = subjectDropdown.querySelectorAll('.subject-option');
+      options.forEach((opt, i) => {
+        opt.classList.toggle('bg-skyaccent-soft', i === activeSubjectIndex);
+        if (i === activeSubjectIndex) {
+          opt.scrollIntoView({ block: 'nearest' });
+        }
+      });
+    }
+
+    function selectSubject(subject, shouldPopulateTopics = true) {
+      subjectSelect.value = subject;
+      subjectSearch.value = subject;
+      subjectClearBtn.classList.toggle('hidden', !subject);
+      if (shouldPopulateTopics) {
+        populateTopics();
+      }
+    }
+
     function populateSubjects() {
       const bank = getQuestionBank();
-      const subjects = Object.keys(bank);
-      subjectSelect.innerHTML = '';
+      allSubjects = Object.keys(bank);
 
-      if (!subjects.length) {
-        bankStatus.textContent = 'No question bank files loaded. Check that ./questions/English_ss1_1st_term.js exists and registers on window.QUESTION_BANK.';
+      if (!allSubjects.length) {
+        bankStatus.textContent = 'No question bank files loaded. Check that ./questions/Englishss1term1.js exists and registers on window.QUESTION_BANK.';
         bankStatus.classList.remove('hidden');
+        subjectSelect.value = '';
+        subjectSearch.value = '';
+        subjectSearch.disabled = true;
         topicSelect.innerHTML = '';
         tutorialTitle.textContent = 'No Topics Available';
         tutorialNotes.textContent = '';
         return;
       }
 
+      subjectSearch.disabled = false;
       bankStatus.classList.add('hidden');
-      subjects.forEach(subject => {
-        const opt = document.createElement('option');
-        opt.value = subject;
-        opt.textContent = subject;
-        subjectSelect.appendChild(opt);
-      });
-      populateTopics();
+      selectSubject(allSubjects[0], true);
     }
 
     function populateTopics() {
@@ -291,8 +411,9 @@
       const topic = topicSelect.value;
       const requestedCount = parseInt(countSelect.value, 10) || 10;
       const data = bank[subject]?.[topic];
-      if (!data || !Array.isArray(data.items) || !data.items.length) {
-        validationMsg.textContent = 'No questions found for this selection.';
+
+      if (!subject || !data || !Array.isArray(data.items) || !data.items.length) {
+        validationMsg.textContent = 'Please choose a valid subject and topic with questions.';
         return;
       }
 
@@ -402,11 +523,69 @@
       resultSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
 
-    // Event Listeners
-    subjectSelect.addEventListener('change', populateTopics);
+    // Searchable Subject Combobox Events
+    subjectSearch.addEventListener('focus', openSubjectDropdown);
+    subjectSearch.addEventListener('input', () => {
+      openSubjectDropdown();
+      const exact = allSubjects.find(s => s.toLowerCase() === subjectSearch.value.trim().toLowerCase());
+      if (exact) {
+        selectSubject(exact, true);
+      }
+    });
+    subjectSearch.addEventListener('keydown', e => {
+      if (subjectDropdown.classList.contains('hidden') && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) {
+        openSubjectDropdown();
+        return;
+      }
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        activeSubjectIndex = Math.min(activeSubjectIndex + 1, filteredSubjects.length - 1);
+        updateActiveHighlight();
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        activeSubjectIndex = Math.max(activeSubjectIndex - 1, 0);
+        updateActiveHighlight();
+      } else if (e.key === 'Enter' && !subjectDropdown.classList.contains('hidden')) {
+        e.preventDefault();
+        const chosen = filteredSubjects[activeSubjectIndex] || filteredSubjects[0];
+        if (chosen) {
+          selectSubject(chosen, true);
+          closeSubjectDropdown();
+        }
+      } else if (e.key === 'Escape') {
+        closeSubjectDropdown();
+      }
+    });
+
+    subjectClearBtn.addEventListener('click', () => {
+      subjectSearch.value = '';
+      subjectClearBtn.classList.add('hidden');
+      subjectSearch.focus();
+      openSubjectDropdown();
+    });
+
+    subjectToggleBtn.addEventListener('click', () => {
+      if (subjectDropdown.classList.contains('hidden')) {
+        subjectSearch.focus();
+        openSubjectDropdown();
+      } else {
+        closeSubjectDropdown();
+      }
+    });
+
+    document.addEventListener('click', e => {
+      if (!subjectCombobox.contains(e.target)) {
+        closeSubjectDropdown();
+      }
+    });
+
+    // Other Event Listeners
     topicSelect.addEventListener('change', updateTutorialCard);
     quizSetupForm.addEventListener('submit', e => {
       e.preventDefault();
+      if (!subjectSelect.value && filteredSubjects.length) {
+        selectSubject(filteredSubjects[0], true);
+      }
       generateQuiz();
     });
     submitQuizBtn.addEventListener('click', submitQuiz);
@@ -417,6 +596,9 @@
       validationMsg.textContent = '';
       quizSection.classList.add('hidden');
       resultSection.classList.add('hidden');
+      if (allSubjects.length) {
+        selectSubject(allSubjects[0], true);
+      }
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
