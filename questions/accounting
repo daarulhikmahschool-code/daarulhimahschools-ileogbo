@@ -27,10 +27,8 @@ window.QUESTION_BANK["Accounting (SS1 - 1st Term)"] = {
             { q: "If a business has Assets of ₦500,000 and Liabilities of ₦180,000, what is its Capital?", opts: ["₦320,000", "₦680,000", "₦180,000", "₦500,000"], ans: 0, exp: "Capital = Assets - Liabilities = ₦500,000 - ₦180,000 = ₦320,000." },
             { q: "If Capital is ₦250,000 and Liabilities are ₦90,000, what are the Total Assets?", opts: ["₦340,000", "₦160,000", "₦250,000", "₦90,000"], ans: 0, exp: "Assets = Capital + Liabilities = ₦250,000 + ₦90,000 = ₦340,000." }
           ]
-        }
-      },
-
-      "Accounting (SS1 - First Term)": {
+        },
+      
         "Book-Keeping and Accounting": {
           badge: "SS1 Financial Accounting • Term 1",
           notes: "Book-keeping is the systematic, chronological, and clerical recording of financial transactions. Accounting goes further by identifying, measuring, recording, analyzing, interpreting, and communicating financial information to aid decision making.",
@@ -241,7 +239,7 @@ window.QUESTION_BANK["Accounting (SS1 - 1st Term)"] = {
         }
       },
 
-      "Accounting (SS1 - Second Term)": {
+      window.QUESTION_BANK["Accounting (SS1 - 2nd Term)"] = {
         "Bank Reconciliation Statement": {
           badge: "SS1 Financial Accounting • Term 2",
           notes: "A Bank Reconciliation Statement explains the difference between the Bank balance in the Cash Book and the balance shown on the Bank Statement at a given date. Common causes of difference include unpresented cheques, uncredited (outstanding) deposits, bank charges, direct debits/standing orders, direct credits, and dishonoured cheques.",
@@ -426,7 +424,7 @@ window.QUESTION_BANK["Accounting (SS1 - 1st Term)"] = {
         }
       },
 
-      "Accounting (SS1 - Third Term)": {
+     window.QUESTION_BANK["Accounting (SS1 - 3rd Term)"] = {
         "Manufacturing Accounts": {
           badge: "SS1 Financial Accounting • Term 3",
           notes: "A Manufacturing Account calculates the Prime Cost and total Production Cost of goods manufactured before they are transferred to the Trading Account. Prime Cost = Direct Materials + Direct Labour + Direct Expenses. Production Cost = Prime Cost + Factory Overheads + Work-in-Progress adjustment.",
